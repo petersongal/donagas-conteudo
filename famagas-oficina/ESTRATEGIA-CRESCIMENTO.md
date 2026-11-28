@@ -182,3 +182,9 @@ Feito antes do fechamento do ciclo 1 porque os roteiros acabavam em 17/11 e a pr
 - L (série dos campeões): "panela preta por baixo" e "o gás desce pro chão" passam de 2x a média (354 views).
 - D a I continuam em aberto e são julgadas em 03/12.
 - **Produção do lote 4 parada em 26/11:** a fal.ai recusou por saldo esgotado ("Exhausted balance") depois do 3º Reels; nada foi agendado. Os 7 roteiros estão prontos e conferidos em modo teste. Quando o Peterson colocar crédito, a rodada diária das 10h23 produz tudo sozinha. A fábrica foi corrigida para não perder os Reels já prontos quando a fal.ai falha no meio e para mostrar o motivo no log.
+
+### Decisão do Peterson de 27/11/2026: só vídeos reais
+Os Reels automáticos do mascote têm engajamento baixíssimo. A partir de 27/11 o @famagas_ só publica vídeo real (o Peterson falando ou pessoas reais), na linha informativa que dá resultado (segurança e temas polêmicos sobre gás). Detalhes no Projeto: `claude/DECISAO-so-videos-reais-2026-11-27.md`.
+- **Lote 4 do mascote cancelado.** Em 28/11 os 7 roteiros foram movidos para `reels/roteiros-pausados/` (a fábrica só lê `reels/roteiros/`), para não serem produzidos nem agendados se a fal.ai voltar a ter saldo. Os temas servem de pauta para vídeos reais.
+- As hipóteses D a L ficam sem julgamento (não haverá mais Reels do mascote para medir). O que fica de aprendizado: verdade que assusta sobre o gás é o tema que mais alcança; pessoa de verdade segura 3 a 4 vezes mais tempo; Reels colados no mesmo dia derrubam o segundo.
+
