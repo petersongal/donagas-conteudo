@@ -1,7 +1,7 @@
 {
  "conta": "appdonagas",
- "gerado_em": "2026-11-28T08:26:35.454Z",
- "ultima_coleta": "2026-11-28T06:00:02.688Z",
+ "gerado_em": "2026-11-28T17:48:39.425Z",
+ "ultima_coleta": "2026-11-28T15:15:05.574Z",
  "seguidores_hist": [
   {
    "d": "2026-11-10",
@@ -95,7 +95,7 @@
   },
   {
    "d": "2026-11-28",
-   "seguidores": 996,
+   "seguidores": 997,
    "posts": 82
   }
  ],
@@ -158,7 +158,7 @@
     "comments": 2,
     "total_interactions": 4
    },
-   "metricas_em": "2026-11-27T04:15:15.65+00:00"
+   "metricas_em": "2026-11-28T09:15:10.929+00:00"
   },
   {
    "id": "2026-11-06-feed-pague-na-entrega",
@@ -196,7 +196,7 @@
     "comments": 0,
     "total_interactions": 2
    },
-   "metricas_em": "2026-11-27T10:30:16.641+00:00"
+   "metricas_em": "2026-11-28T12:15:11.308+00:00"
   },
   {
    "id": "2026-11-07-story-0830",
@@ -294,7 +294,7 @@
     "comments": 1,
     "total_interactions": 5
    },
-   "metricas_em": "2026-11-27T10:30:17.221+00:00"
+   "metricas_em": "2026-11-28T12:15:11.808+00:00"
   },
   {
    "id": "2026-11-08-feed-troca-ou-completo",
@@ -313,7 +313,7 @@
     "comments": 0,
     "total_interactions": 4
    },
-   "metricas_em": "2026-11-27T04:15:15.217+00:00"
+   "metricas_em": "2026-11-28T09:15:10.236+00:00"
   },
   {
    "id": "2026-11-08-feed-faq-marca",
@@ -362,7 +362,7 @@
     "comments": 0,
     "total_interactions": 3
    },
-   "metricas_em": "2026-11-27T10:30:17.495+00:00"
+   "metricas_em": "2026-11-28T12:15:12.133+00:00"
   },
   {
    "id": "2026-11-09-feed-economia",
@@ -381,7 +381,7 @@
     "comments": 0,
     "total_interactions": 1
    },
-   "metricas_em": "2026-11-27T07:30:11.011+00:00"
+   "metricas_em": "2026-11-28T09:15:11.272+00:00"
   },
   {
    "id": "2026-11-09-feed-passo-baixar",
@@ -400,7 +400,7 @@
     "comments": 0,
     "total_interactions": 3
    },
-   "metricas_em": "2026-11-27T10:30:18.746+00:00"
+   "metricas_em": "2026-11-28T15:15:16.491+00:00"
   },
   {
    "id": "2026-11-10-story-0830",
@@ -436,7 +436,7 @@
     "comments": 0,
     "total_interactions": 3
    },
-   "metricas_em": "2026-11-27T10:30:18.324+00:00"
+   "metricas_em": "2026-11-28T15:15:15.963+00:00"
   },
   {
    "id": "2026-11-10-feed-quanto-dura",
@@ -455,7 +455,7 @@
     "comments": 0,
     "total_interactions": 3
    },
-   "metricas_em": "2026-11-27T10:30:17.964+00:00"
+   "metricas_em": "2026-11-28T12:15:12.596+00:00"
   },
   {
    "id": "2026-11-12-reels-botijao-deitado",
@@ -608,7 +608,7 @@
     "comments": 0,
     "total_interactions": 1
    },
-   "metricas_em": "2026-11-27T13:45:18.916+00:00"
+   "metricas_em": "2026-11-28T15:15:20.437+00:00"
   },
   {
    "id": "2026-11-13-reels-7-habitos",
@@ -628,7 +628,7 @@
     "total_interactions": 2,
     "ig_reels_avg_watch_time": 3305
    },
-   "metricas_em": "2026-11-27T13:45:17.468+00:00"
+   "metricas_em": "2026-11-28T15:15:19.051+00:00"
   },
   {
    "id": "2026-11-13-story-0830-v2",
@@ -664,7 +664,7 @@
     "comments": 0,
     "total_interactions": 1
    },
-   "metricas_em": "2026-11-27T07:30:12.148+00:00"
+   "metricas_em": "2026-11-28T09:15:12.584+00:00"
   },
   {
    "id": "2026-11-14-reels-crepioca",
@@ -740,7 +740,7 @@
     "total_interactions": 4,
     "ig_reels_avg_watch_time": 5023
    },
-   "metricas_em": "2026-11-27T07:30:11.332+00:00"
+   "metricas_em": "2026-11-28T09:15:11.633+00:00"
   },
   {
    "id": "2026-11-15-story-0830-v2",
@@ -944,7 +944,7 @@
     "comments": 0,
     "total_interactions": 2
    },
-   "metricas_em": "2026-11-27T13:45:16.955+00:00"
+   "metricas_em": "2026-11-28T15:15:17.18+00:00"
   },
   {
    "id": "2026-11-19-reels-3-jantas",
@@ -1149,7 +1149,7 @@
     "total_interactions": 1,
     "ig_reels_avg_watch_time": 6289
    },
-   "metricas_em": "2026-11-27T07:30:12.503+00:00"
+   "metricas_em": "2026-11-28T12:15:10.154+00:00"
   },
   {
    "id": "2026-11-22-story-0830-v2",
@@ -1292,15 +1292,15 @@
    "permalink": "https://www.instagram.com/reel/DgI-tmRNQRS/",
    "metricas": {
     "likes": 2,
-    "reach": 11,
+    "reach": 12,
     "saved": 0,
-    "views": 12,
+    "views": 13,
     "shares": 0,
     "comments": 0,
     "total_interactions": 2,
-    "ig_reels_avg_watch_time": 3831
+    "ig_reels_avg_watch_time": 3577
    },
-   "metricas_em": "2026-11-27T07:30:12.854+00:00"
+   "metricas_em": "2026-11-28T12:15:10.884+00:00"
   },
   {
    "id": "2026-11-25-story-0830-v2",
@@ -1331,12 +1331,12 @@
     "likes": 1,
     "reach": 7,
     "saved": 0,
-    "views": 16,
+    "views": 17,
     "shares": 0,
     "comments": 0,
     "total_interactions": 1
    },
-   "metricas_em": "2026-11-27T07:30:11.713+00:00"
+   "metricas_em": "2026-11-28T09:15:12.025+00:00"
   },
   {
    "id": "2026-11-25-reels-cuscuz-na-cuscuzeira",
@@ -1385,14 +1385,14 @@
    "permalink": "https://www.instagram.com/p/DgNUykaE9a7/",
    "metricas": {
     "likes": 0,
-    "reach": 3,
+    "reach": 4,
     "saved": 0,
-    "views": 5,
+    "views": 7,
     "shares": 0,
     "comments": 0,
     "total_interactions": 0
    },
-   "metricas_em": "2026-11-27T13:45:18.19+00:00"
+   "metricas_em": "2026-11-28T15:15:19.879+00:00"
   },
   {
    "id": "2026-11-26-reels-botijao-na-lista-da-ceia",
@@ -1422,8 +1422,14 @@
    "publicado_em": "2026-11-27T11:30:18.482+00:00",
    "status": "publicado",
    "permalink": "https://www.instagram.com/stories/appdonagas/4039609563858760979",
-   "metricas": null,
-   "metricas_em": null
+   "metricas": {
+    "reach": 9,
+    "views": 9,
+    "shares": 0,
+    "replies": 0,
+    "total_interactions": 0
+   },
+   "metricas_em": "2026-11-28T09:15:06.664+00:00"
   },
   {
    "id": "2026-11-27-reels-pink-friday-voce-nunca-viu",
