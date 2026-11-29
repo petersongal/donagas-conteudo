@@ -2260,5 +2260,43 @@
   "objetivo": "download",
   "cta": "Comente APP",
   "lote": "pink-friday"
+ },
+ {
+  "id": "2026-11-30-reels-pink-friday-nao-compre-gas-hoje",
+  "tipo": "reels",
+  "abordagem": "Reels (vídeo real do Peterson): Pink Friday: não compre gás hoje! (sério)",
+  "legenda": "Não compre gás hoje! 🛑 Sério: se o seu botijão ainda está cheio, não precisa.\n\nMas faça uma coisa: baixe o app Dona Gás HOJE. Na Pink Friday você ganha R$ 15 de desconto, e ele fica guardado para quando o seu gás acabar. 💗\n\n💬 Comente APP que eu te mando o link no direct.\n\nÚltimo dia! R$ 15 de desconto no 1º pedido pelo app, para quem criar a conta até 30/11/2026.\n\n#pinkfriday #appdonagas #gasdecozinha #blackfriday #desconto",
+  "imagens": [
+   "posts/2026-11-30-reels-pink-friday-nao-compre-gas-hoje/reel.mp4",
+   "posts/2026-11-30-reels-pink-friday-nao-compre-gas-hoje/capa.jpg"
+  ],
+  "video": "posts/2026-11-30-reels-pink-friday-nao-compre-gas-hoje/reel.mp4",
+  "capa": "posts/2026-11-30-reels-pink-friday-nao-compre-gas-hoje/capa.jpg",
+  "agendado_para": "2026-11-30T11:30:00-03:00",
+  "aprovado": true,
+  "pilar": "C",
+  "layout": "reels",
+  "objetivo": "download",
+  "cta": "Comente APP",
+  "lote": "pink-friday"
+ },
+ {
+  "id": "2026-11-30-reels-pink-friday-ninguem-lembrou",
+  "tipo": "reels",
+  "abordagem": "Reels (vídeo real do Peterson): Pink Friday: Black Friday e do seu gás ninguém lembrou",
+  "legenda": "Todo mundo fazendo Black Friday… e do seu gás, ninguém lembrou. A Dona Gás lembrou! 💗\n\nÉ a Pink Friday: baixe o app Dona Gás e ganhe R$ 15 de desconto no seu primeiro pedido. Não precisa comprar agora: o desconto fica guardado esperando o seu gás acabar.\n\n⏳ Só até HOJE, 30/11.\n💬 Comente APP que eu te mando o link no direct.\n\nR$ 15 de desconto no 1º pedido pelo app, para quem criar a conta até 30/11/2026.\n\n#pinkfriday #appdonagas #gasdecozinha #blackfriday #desconto",
+  "imagens": [
+   "posts/2026-11-30-reels-pink-friday-ninguem-lembrou/reel.mp4",
+   "posts/2026-11-30-reels-pink-friday-ninguem-lembrou/capa.jpg"
+  ],
+  "video": "posts/2026-11-30-reels-pink-friday-ninguem-lembrou/reel.mp4",
+  "capa": "posts/2026-11-30-reels-pink-friday-ninguem-lembrou/capa.jpg",
+  "agendado_para": "2026-11-30T18:30:00-03:00",
+  "aprovado": true,
+  "pilar": "C",
+  "layout": "reels",
+  "objetivo": "download",
+  "cta": "Comente APP",
+  "lote": "pink-friday"
  }
 ]
