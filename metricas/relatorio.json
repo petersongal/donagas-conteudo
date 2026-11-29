@@ -1,7 +1,7 @@
 {
  "conta": "appdonagas",
- "gerado_em": "2026-11-29T00:00:22.282Z",
- "ultima_coleta": "2026-11-28T21:45:02.016Z",
+ "gerado_em": "2026-11-29T07:56:54.568Z",
+ "ultima_coleta": "2026-11-29T07:00:11.792Z",
  "seguidores_hist": [
   {
    "d": "2026-11-10",
@@ -97,6 +97,11 @@
    "d": "2026-11-28",
    "seguidores": 997,
    "posts": 82
+  },
+  {
+   "d": "2026-11-29",
+   "seguidores": 997,
+   "posts": 83
   }
  ],
  "posts": [
@@ -117,7 +122,7 @@
     "comments": 5,
     "total_interactions": 12
    },
-   "metricas_em": "2026-11-28T02:45:14.535+00:00"
+   "metricas_em": "2026-11-29T07:00:20.807+00:00"
   },
   {
    "id": "2026-11-05-story-1900",
@@ -226,7 +231,7 @@
     "comments": 0,
     "total_interactions": 3
    },
-   "metricas_em": "2026-11-27T23:45:13.001+00:00"
+   "metricas_em": "2026-11-29T04:00:15.975+00:00"
   },
   {
    "id": "2026-11-07-feed-compare-precos",
@@ -245,7 +250,7 @@
     "comments": 2,
     "total_interactions": 3
    },
-   "metricas_em": "2026-11-28T02:45:15.697+00:00"
+   "metricas_em": "2026-11-29T07:00:22.092+00:00"
   },
   {
    "id": "2026-11-07-feed-receita-ovos",
@@ -264,7 +269,7 @@
     "comments": 0,
     "total_interactions": 3
    },
-   "metricas_em": "2026-11-27T23:45:13.865+00:00"
+   "metricas_em": "2026-11-29T04:00:16.382+00:00"
   },
   {
    "id": "2026-11-08-story-0830",
@@ -332,7 +337,7 @@
     "comments": 1,
     "total_interactions": 4
    },
-   "metricas_em": "2026-11-27T23:45:14.315+00:00"
+   "metricas_em": "2026-11-29T04:00:16.788+00:00"
   },
   {
    "id": "2026-11-09-story-0830",
@@ -489,6 +494,17 @@
    "metricas_em": "2026-11-28T21:45:09.626+00:00"
   },
   {
+   "id": "2026-11-10-feed-passo-enderecos",
+   "tipo": "carrossel",
+   "abordagem": "Passo a passo: salve seus endereços",
+   "agendado_para": "2026-11-10T22:30:00+00:00",
+   "publicado_em": "2026-11-10T22:45:37.176+00:00",
+   "status": "publicado",
+   "permalink": "https://www.instagram.com/p/DflApHQE1nM/",
+   "metricas": null,
+   "metricas_em": null
+  },
+  {
    "id": "2026-11-10-feed-tipos-quando-o-gas-acaba",
    "tipo": "carrossel",
    "abordagem": "Humor: tipos de pessoa quando o gás acaba",
@@ -506,17 +522,6 @@
     "total_interactions": 3
    },
    "metricas_em": "2026-11-28T21:45:10.092+00:00"
-  },
-  {
-   "id": "2026-11-10-feed-passo-enderecos",
-   "tipo": "carrossel",
-   "abordagem": "Passo a passo: salve seus endereços",
-   "agendado_para": "2026-11-10T22:30:00+00:00",
-   "publicado_em": "2026-11-10T22:45:37.176+00:00",
-   "status": "publicado",
-   "permalink": "https://www.instagram.com/p/DflApHQE1nM/",
-   "metricas": null,
-   "metricas_em": null
   },
   {
    "id": "2026-11-11-story-0830-v2",
@@ -684,7 +689,7 @@
     "total_interactions": 6,
     "ig_reels_avg_watch_time": 4077
    },
-   "metricas_em": "2026-11-28T02:45:14.157+00:00"
+   "metricas_em": "2026-11-29T04:00:18.197+00:00"
   },
   {
    "id": "2026-11-14-story-0830-v2",
@@ -720,7 +725,7 @@
     "comments": 0,
     "total_interactions": 1
    },
-   "metricas_em": "2026-11-28T02:45:15.267+00:00"
+   "metricas_em": "2026-11-29T07:00:21.276+00:00"
   },
   {
    "id": "2026-11-15-reels-pressao-x-comum",
@@ -832,7 +837,7 @@
     "comments": 2,
     "total_interactions": 5
    },
-   "metricas_em": "2026-11-27T20:30:16.549+00:00"
+   "metricas_em": "2026-11-29T01:00:11.871+00:00"
   },
   {
    "id": "2026-11-17-reels-so-quem-ficou-sem-gas",
@@ -852,7 +857,7 @@
     "total_interactions": 3,
     "ig_reels_avg_watch_time": 2448
    },
-   "metricas_em": "2026-11-28T02:45:13.815+00:00"
+   "metricas_em": "2026-11-29T04:00:17.779+00:00"
   },
   {
    "id": "2026-11-17-story-0830-v2",
@@ -964,7 +969,7 @@
     "total_interactions": 4,
     "ig_reels_avg_watch_time": 4702
    },
-   "metricas_em": "2026-11-27T23:45:12.482+00:00"
+   "metricas_em": "2026-11-29T01:00:13.049+00:00"
   },
   {
    "id": "2026-11-19-story-0830-v2",
@@ -1000,7 +1005,7 @@
     "comments": 0,
     "total_interactions": 0
    },
-   "metricas_em": "2026-11-28T02:45:13.43+00:00"
+   "metricas_em": "2026-11-29T04:00:17.341+00:00"
   },
   {
    "id": "2026-11-19-reels-pipoca",
@@ -1057,7 +1062,7 @@
     "total_interactions": 2,
     "ig_reels_avg_watch_time": 4983
    },
-   "metricas_em": "2026-11-28T06:00:12.599+00:00"
+   "metricas_em": "2026-11-29T07:00:23.417+00:00"
   },
   {
    "id": "2026-11-20-story-0830-v2",
@@ -1093,7 +1098,7 @@
     "comments": 0,
     "total_interactions": 1
    },
-   "metricas_em": "2026-11-28T06:00:11.627+00:00"
+   "metricas_em": "2026-11-29T07:00:22.568+00:00"
   },
   {
    "id": "2026-11-20-feed-5-marmitas-1-domingo",
@@ -1105,14 +1110,14 @@
    "permalink": "https://www.instagram.com/p/DgFp0eZkjWJ/",
    "metricas": {
     "likes": 0,
-    "reach": 7,
+    "reach": 8,
     "saved": 0,
-    "views": 10,
+    "views": 12,
     "shares": 0,
     "comments": 0,
     "total_interactions": 0
    },
-   "metricas_em": "2026-11-28T06:00:12.165+00:00"
+   "metricas_em": "2026-11-29T07:00:23.046+00:00"
   },
   {
    "id": "2026-11-21-story-0830-v2",
@@ -1273,14 +1278,14 @@
    "permalink": "https://www.instagram.com/p/DgILMpjkig_/",
    "metricas": {
     "likes": 1,
-    "reach": 10,
+    "reach": 11,
     "saved": 0,
-    "views": 22,
+    "views": 23,
     "shares": 0,
     "comments": 0,
     "total_interactions": 1
    },
-   "metricas_em": "2026-11-27T23:45:12.123+00:00"
+   "metricas_em": "2026-11-29T01:00:12.581+00:00"
   },
   {
    "id": "2026-11-24-reels-anote-a-data",
@@ -1404,7 +1409,7 @@
    "permalink": "https://www.instagram.com/reel/DgOIQuYz8Rw/",
    "metricas": {
     "likes": 1,
-    "reach": 12,
+    "reach": 13,
     "saved": 0,
     "views": 14,
     "shares": 0,
@@ -1412,7 +1417,7 @@
     "total_interactions": 1,
     "ig_reels_avg_watch_time": 4122
    },
-   "metricas_em": "2026-11-27T20:30:16.141+00:00"
+   "metricas_em": "2026-11-29T01:00:11.484+00:00"
   },
   {
    "id": "2026-11-27-story-0830-v2",
@@ -1440,16 +1445,16 @@
    "status": "publicado",
    "permalink": "https://www.instagram.com/reel/DgQs_0ICjPz/",
    "metricas": {
-    "likes": 6,
-    "reach": 13,
+    "likes": 12,
+    "reach": 99,
     "saved": 0,
-    "views": 27,
+    "views": 138,
     "shares": 7,
-    "comments": 0,
-    "total_interactions": 14,
-    "ig_reels_avg_watch_time": 16914
+    "comments": 1,
+    "total_interactions": 22,
+    "ig_reels_avg_watch_time": 9792
    },
-   "metricas_em": "2026-11-27T23:45:11.695+00:00"
+   "metricas_em": "2026-11-29T01:00:12.244+00:00"
   },
   {
    "id": "2026-11-28-reels-pink-friday-air-fryer",
@@ -1459,8 +1464,17 @@
    "publicado_em": "2026-11-28T22:00:52.397+00:00",
    "status": "publicado",
    "permalink": "https://www.instagram.com/reel/DgTRyLOvv0d/",
-   "metricas": null,
-   "metricas_em": null
+   "metricas": {
+    "likes": 5,
+    "reach": 16,
+    "saved": 0,
+    "views": 20,
+    "shares": 15,
+    "comments": 0,
+    "total_interactions": 20,
+    "ig_reels_avg_watch_time": 11329
+   },
+   "metricas_em": "2026-11-29T01:00:03.34+00:00"
   }
  ]
 }
