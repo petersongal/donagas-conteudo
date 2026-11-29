@@ -620,28 +620,6 @@
   "lote": "chama-da-sorte-semana1"
  },
  {
-  "id": "2026-11-28-reels-chama-nao-perca",
-  "tipo": "reels",
-  "abordagem": "Chama da Sorte: Reels da campanha (nao-perca)",
-  "legenda": "Comprou gás e não pegou seus números? Corre! 🏃‍♀️\n\nCada mês com compra na FamaGás vale 100 números da sorte. Não deixe seu prêmio passar: são R$ 3 mil em prêmios!\n\n📞 Peça seu gás: 0800 010 9669 (ligação grátis e WhatsApp)\n🎟️ Já comprou? Pegue seus 100 números: famagas.com.br/chama-da-sorte\n🗓️ Participação até 31/12/2026 · sorteio em 05/01/2027\n\n📲 Manda pra quem vai pedir gás este mês!\n\nRegulamento completo em famagas.com.br/chama-da-sorte/regulamento. Imagens ilustrativas. Esta promoção não é patrocinada, apoiada, administrada ou associada ao Instagram.\n\n#famagas #promocao #chamadasorte #gasdecozinha #sorteio",
-  "imagens": [
-   "posts/2026-11-28-reels-chama-nao-perca/reel.mp4",
-   "posts/2026-11-28-reels-chama-nao-perca/capa.jpg"
-  ],
-  "video": "posts/2026-11-28-reels-chama-nao-perca/reel.mp4",
-  "capa": "posts/2026-11-28-reels-chama-nao-perca/capa.jpg",
-  "agendado_para": "2026-11-28T10:00:00-03:00",
-  "aprovado": true,
-  "pilar": "CHAMA",
-  "layout": "reels",
-  "objetivo": "participar",
-  "cta": "Peça e cadastre-se",
-  "lote": "chama-da-sorte-semana1",
-  "palavra": null,
-  "gancho": "Comprou gás e não pegou seus números? Corre!",
-  "formato": "campanha"
- },
- {
   "id": "2026-11-28-story-1030-numeros",
   "tipo": "story",
   "abordagem": "Chama da Sorte: story numeros",
@@ -652,28 +630,6 @@
   "agendado_para": "2026-11-28T10:30:00-03:00",
   "aprovado": true,
   "lote": "chama-da-sorte-semana1"
- },
- {
-  "id": "2026-11-28-reels-por-que-p13",
-  "tipo": "reels",
-  "abordagem": "Reels curto (12h): por que o botijão se chama P13",
-  "legenda": "Você sabe por que o botijão de casa se chama P13? 🤔\n\nPorque ele leva 13 quilos de gás. O grandão do comércio leva 45 quilos: é o P45.\n\n📲 Manda pra quem não sabia.\n👇 Você já sabia? Conta aqui.\n\n#gasdecozinha #curiosidades #vocesabia #cozinha #famagas",
-  "imagens": [
-   "posts/2026-11-28-reels-por-que-p13/reel.mp4",
-   "posts/2026-11-28-reels-por-que-p13/capa.jpg"
-  ],
-  "video": "posts/2026-11-28-reels-por-que-p13/reel.mp4",
-  "capa": "posts/2026-11-28-reels-por-que-p13/capa.jpg",
-  "agendado_para": "2026-11-28T12:00:00-03:00",
-  "aprovado": true,
-  "pilar": "C",
-  "layout": "reels",
-  "objetivo": "compartilhar",
-  "cta": "Manda pra quem não sabia",
-  "lote": "reels-semana3",
-  "palavra": null,
-  "gancho": "Por que se chama [P13]?",
-  "formato": "curiosidade"
  },
  {
   "id": "2026-11-28-story-1930-contagem",
@@ -688,28 +644,6 @@
   "lote": "chama-da-sorte-semana1"
  },
  {
-  "id": "2026-11-29-reels-chama-dois-meses",
-  "tipo": "reels",
-  "abordagem": "Chama da Sorte: Reels da campanha (dois-meses)",
-  "legenda": "Novembro + dezembro = 200 números da sorte! 🔥\n\nComprou gás na FamaGás nos dois meses? São 100 números em cada mês. Mais chances de levar um dos 20 prêmios!\n\n📞 Peça seu gás: 0800 010 9669 (ligação grátis e WhatsApp)\n🎟️ Já comprou? Pegue seus 100 números: famagas.com.br/chama-da-sorte\n🗓️ Participação até 31/12/2026 · sorteio em 05/01/2027\n\n📲 Manda pra quem vai pedir gás este mês!\n\nRegulamento completo em famagas.com.br/chama-da-sorte/regulamento. Imagens ilustrativas. Esta promoção não é patrocinada, apoiada, administrada ou associada ao Instagram.\n\n#famagas #promocao #chamadasorte #gasdecozinha #sorteio",
-  "imagens": [
-   "posts/2026-11-29-reels-chama-dois-meses/reel.mp4",
-   "posts/2026-11-29-reels-chama-dois-meses/capa.jpg"
-  ],
-  "video": "posts/2026-11-29-reels-chama-dois-meses/reel.mp4",
-  "capa": "posts/2026-11-29-reels-chama-dois-meses/capa.jpg",
-  "agendado_para": "2026-11-29T10:00:00-03:00",
-  "aprovado": true,
-  "pilar": "CHAMA",
-  "layout": "reels",
-  "objetivo": "participar",
-  "cta": "Peça e cadastre-se",
-  "lote": "chama-da-sorte-semana1",
-  "palavra": null,
-  "gancho": "Novembro + dezembro = 200 números!",
-  "formato": "campanha"
- },
- {
   "id": "2026-11-29-story-1030-pessoa",
   "tipo": "story",
   "abordagem": "Chama da Sorte: story pessoa",
@@ -720,28 +654,6 @@
   "agendado_para": "2026-11-29T10:30:00-03:00",
   "aprovado": true,
   "lote": "chama-da-sorte-semana1"
- },
- {
-  "id": "2026-11-29-reels-feijao-de-molho",
-  "tipo": "reels",
-  "abordagem": "Reels curto: feijão de molho gasta menos gás",
-  "legenda": "Feijão de molho = menos gás no fogo 🫘\n\nDeixe o feijão de molho antes de cozinhar. Ele amolece, cozinha bem mais rápido e o botijão dura mais. É de graça e funciona.\n\n🔖 Salva pra lembrar na véspera.\n💛 Quer ofertas de casa toda semana? Comente CANAL que eu te mando o link.\n\n#gasdecozinha #dicasdecasa #economiadomestica #cozinha #famagas",
-  "imagens": [
-   "posts/2026-11-29-reels-feijao-de-molho/reel.mp4",
-   "posts/2026-11-29-reels-feijao-de-molho/capa.jpg"
-  ],
-  "video": "posts/2026-11-29-reels-feijao-de-molho/reel.mp4",
-  "capa": "posts/2026-11-29-reels-feijao-de-molho/capa.jpg",
-  "agendado_para": "2026-11-29T18:30:00-03:00",
-  "aprovado": true,
-  "pilar": "B",
-  "layout": "reels",
-  "objetivo": "salvar",
-  "cta": "Salva e comente CANAL",
-  "lote": "reels-semana3",
-  "palavra": "CANAL",
-  "gancho": "Seu feijão [gasta gás à toa]",
-  "formato": "alerta"
  },
  {
   "id": "2026-11-29-story-1930-premios",
@@ -756,48 +668,52 @@
   "lote": "chama-da-sorte-semana1"
  },
  {
-  "id": "2026-11-30-reels-arroz-lava-ou-nao-lava",
+  "id": "2026-11-30-reels-real-chama-dobre-a-chance",
   "tipo": "reels",
-  "abordagem": "Reels curto (12h): arroz, lava ou não lava? (pergunta que divide)",
-  "legenda": "Arroz: LAVA ou NÃO LAVA? 🍚\n\nEssa pergunta divide qualquer família. Tem quem jure que lavado fica soltinho, tem quem jogue direto na panela.\n\n👇 E na sua casa, como é? Comenta aqui: LAVA ou NÃO LAVA.\n📲 Manda pra quem discorda de você.\n\n#arroz #cozinha #vidadecasa #almoco #famagas",
+  "abordagem": "Reels (vídeo real do Peterson): Chama da Sorte: dobre sua chance (novembro + dezembro)",
+  "legenda": "Quer dobrar a sua chance de ganhar uma air fryer sem gastar 1 real a mais? 🔥\n\nNa Chama da Sorte, quem compra gás em novembro ganha 100 números e quem compra em dezembro ganha MAIS 100. São 200 números para concorrer a 20 prêmios!\n\nNovembro acaba HOJE. Faça seu pedido com a FamaGás e participe.\n\n📞 Peça seu gás: 0800 010 9669 (ligação grátis) ou pelo WhatsApp.\n🗓️ Sorteio em 05/01/2027 · 20 prêmios · R$ 3 mil em prêmios.\nRegulamento: famagas.com.br/chama-da-sorte · Imagens ilustrativas.\n\nEsta promoção não é patrocinada, apoiada, administrada ou associada ao Instagram.\n\n#famagas #chamadasorte #promoção #gasdecozinha #sorteio",
   "imagens": [
-   "posts/2026-11-30-reels-arroz-lava-ou-nao-lava/reel.mp4",
-   "posts/2026-11-30-reels-arroz-lava-ou-nao-lava/capa.jpg"
+   "posts/2026-11-30-reels-real-chama-dobre-a-chance/reel.mp4",
+   "posts/2026-11-30-reels-real-chama-dobre-a-chance/capa.jpg"
   ],
-  "video": "posts/2026-11-30-reels-arroz-lava-ou-nao-lava/reel.mp4",
-  "capa": "posts/2026-11-30-reels-arroz-lava-ou-nao-lava/capa.jpg",
+  "video": "posts/2026-11-30-reels-real-chama-dobre-a-chance/reel.mp4",
+  "capa": "posts/2026-11-30-reels-real-chama-dobre-a-chance/capa.jpg",
   "agendado_para": "2026-11-30T12:00:00-03:00",
   "aprovado": true,
-  "pilar": "A",
   "layout": "reels",
-  "objetivo": "comentar",
-  "cta": "Conta nos comentários",
-  "lote": "reels-semana3",
-  "palavra": null,
-  "gancho": "Arroz: [lava] ou não lava?",
-  "formato": "pergunta"
+  "lote": "videos-reais-1"
  },
  {
-  "id": "2026-12-01-reels-abrir-o-forno",
+  "id": "2026-11-30-reels-real-gas-nao-tem-cheiro",
   "tipo": "reels",
-  "abordagem": "Reels curto: abrir o forno toda hora gasta gás",
-  "legenda": "Abre o forno toda hora pra espiar o bolo? 👀\n\nCada vez que a porta abre, o calor escapa. O bolo demora mais e o gás vai embora. Espie pelo vidro e só abra perto do final.\n\n🔖 Salva pra lembrar no próximo bolo.\n💛 Quer ofertas de casa toda semana? Comente CANAL que eu te mando o link.\n\n#gasdecozinha #dicasdecasa #economiadomestica #cozinha #famagas",
+  "abordagem": "Reels (vídeo real do Peterson): Segurança: o gás não tem cheiro",
+  "legenda": "O gás de cozinha NÃO tem cheiro. Nenhum. 😮\n\nAquele cheiro forte é colocado de propósito, para você perceber quando tem vazamento. Sentiu esse cheiro em casa? Não ignore: abra as janelas, feche o registro do botijão e saia de perto.\n\n💬 Me conta aqui: você sabia disso?\n\n📞 Peça seu gás: 0800 010 9669 (ligação grátis) ou pelo WhatsApp.\n\n#famagas #gasdecozinha #seguranca #dicas #botijao",
   "imagens": [
-   "posts/2026-12-01-reels-abrir-o-forno/reel.mp4",
-   "posts/2026-12-01-reels-abrir-o-forno/capa.jpg"
+   "posts/2026-11-30-reels-real-gas-nao-tem-cheiro/reel.mp4",
+   "posts/2026-11-30-reels-real-gas-nao-tem-cheiro/capa.jpg"
   ],
-  "video": "posts/2026-12-01-reels-abrir-o-forno/reel.mp4",
-  "capa": "posts/2026-12-01-reels-abrir-o-forno/capa.jpg",
+  "video": "posts/2026-11-30-reels-real-gas-nao-tem-cheiro/reel.mp4",
+  "capa": "posts/2026-11-30-reels-real-gas-nao-tem-cheiro/capa.jpg",
+  "agendado_para": "2026-11-30T18:30:00-03:00",
+  "aprovado": true,
+  "layout": "reels",
+  "lote": "videos-reais-1"
+ },
+ {
+  "id": "2026-12-01-reels-real-nao-acenda-a-luz",
+  "tipo": "reels",
+  "abordagem": "Reels (vídeo real do Peterson): Segurança: cheiro de gás? não acenda a luz",
+  "legenda": "Sentiu cheiro forte de gás em casa? A primeira coisa que quase todo mundo faz é a mais perigosa: acender a luz. ⚠️\n\nO interruptor solta faísca. Não ligue nem desligue nada. Abra portas e janelas, feche o registro e saia. Lá de fora, ligue 193.\n\n📲 Mande este vídeo para quem mora com você.\n\n📞 Peça seu gás: 0800 010 9669 (ligação grátis) ou pelo WhatsApp.\n\n#famagas #gasdecozinha #seguranca #dicas #botijao",
+  "imagens": [
+   "posts/2026-12-01-reels-real-nao-acenda-a-luz/reel.mp4",
+   "posts/2026-12-01-reels-real-nao-acenda-a-luz/capa.jpg"
+  ],
+  "video": "posts/2026-12-01-reels-real-nao-acenda-a-luz/reel.mp4",
+  "capa": "posts/2026-12-01-reels-real-nao-acenda-a-luz/capa.jpg",
   "agendado_para": "2026-12-01T18:30:00-03:00",
   "aprovado": true,
-  "pilar": "B",
   "layout": "reels",
-  "objetivo": "salvar",
-  "cta": "Salva e comente CANAL",
-  "lote": "reels-semana3",
-  "palavra": "CANAL",
-  "gancho": "Abre o forno [toda hora]?",
-  "formato": "alerta"
+  "lote": "videos-reais-1"
  },
  {
   "id": "2026-12-02-reels-peterson-02-me-responde",
@@ -814,6 +730,70 @@
   "aprovado": true,
   "layout": "reels",
   "lote": "chama-da-sorte-peterson"
+ },
+ {
+  "id": "2026-12-02-reels-real-mangueira-vencida",
+  "tipo": "reels",
+  "abordagem": "Reels (vídeo real do Peterson): Segurança: a mangueira do gás tem validade",
+  "legenda": "A mangueira do seu gás tem data de validade. E a sua pode estar vencida agora. 👀\n\nOlhe na própria mangueira: a data vem escrita nela (a mangueira com selo do Inmetro vale 5 anos). Mangueira vencida resseca, racha e pode vazar.\n\n💬 Olhou a sua? Escreva aqui o ano que está marcado nela.\n\n📞 Peça seu gás: 0800 010 9669 (ligação grátis) ou pelo WhatsApp.\n\n#famagas #gasdecozinha #seguranca #dicas #botijao",
+  "imagens": [
+   "posts/2026-12-02-reels-real-mangueira-vencida/reel.mp4",
+   "posts/2026-12-02-reels-real-mangueira-vencida/capa.jpg"
+  ],
+  "video": "posts/2026-12-02-reels-real-mangueira-vencida/reel.mp4",
+  "capa": "posts/2026-12-02-reels-real-mangueira-vencida/capa.jpg",
+  "agendado_para": "2026-12-02T21:00:00-03:00",
+  "aprovado": true,
+  "layout": "reels",
+  "lote": "videos-reais-1"
+ },
+ {
+  "id": "2026-12-03-reels-real-botijao-deitado",
+  "tipo": "reels",
+  "abordagem": "Reels (vídeo real do Peterson): Segurança: nunca deite o botijão",
+  "legenda": "Tem gente que deita o botijão para usar o restinho do gás. NÃO faça isso. 🚫\n\nO botijão foi feito para trabalhar em pé. Deitado, o gás pode sair líquido pela válvula, e isso é muito perigoso. Acabou o gás? Acabou. Troque o botijão.\n\n💬 Você já viu alguém fazer isso? Comenta aqui.\n\n📞 Peça seu gás: 0800 010 9669 (ligação grátis) ou pelo WhatsApp.\n\n#famagas #gasdecozinha #seguranca #dicas #botijao",
+  "imagens": [
+   "posts/2026-12-03-reels-real-botijao-deitado/reel.mp4",
+   "posts/2026-12-03-reels-real-botijao-deitado/capa.jpg"
+  ],
+  "video": "posts/2026-12-03-reels-real-botijao-deitado/reel.mp4",
+  "capa": "posts/2026-12-03-reels-real-botijao-deitado/capa.jpg",
+  "agendado_para": "2026-12-03T18:30:00-03:00",
+  "aprovado": true,
+  "layout": "reels",
+  "lote": "videos-reais-1"
+ },
+ {
+  "id": "2026-12-04-reels-real-teste-do-fosforo",
+  "tipo": "reels",
+  "abordagem": "Reels (vídeo real do Peterson): Segurança: vazamento se testa com água e sabão",
+  "legenda": "Pare de testar vazamento de gás com fósforo ou isqueiro. 🔥🚫\n\nO jeito certo é simples: água com sabão. Passe a espuma na mangueira e no registro. Fez bolha? Tem vazamento: feche o registro e chame um profissional.\n\n📌 Salve este vídeo. Um dia você pode precisar.\n\n📞 Peça seu gás: 0800 010 9669 (ligação grátis) ou pelo WhatsApp.\n\n#famagas #gasdecozinha #seguranca #dicas #botijao",
+  "imagens": [
+   "posts/2026-12-04-reels-real-teste-do-fosforo/reel.mp4",
+   "posts/2026-12-04-reels-real-teste-do-fosforo/capa.jpg"
+  ],
+  "video": "posts/2026-12-04-reels-real-teste-do-fosforo/reel.mp4",
+  "capa": "posts/2026-12-04-reels-real-teste-do-fosforo/capa.jpg",
+  "agendado_para": "2026-12-04T18:30:00-03:00",
+  "aprovado": true,
+  "layout": "reels",
+  "lote": "videos-reais-1"
+ },
+ {
+  "id": "2026-12-05-reels-real-chama-100-numeros",
+  "tipo": "reels",
+  "abordagem": "Reels (vídeo real do Peterson): Chama da Sorte: 100 números e você nem sabe",
+  "legenda": "Comprou gás na FamaGás este mês? Você pode ter 100 números da sorte e nem saber! 🍀\n\nÉ a Chama da Sorte: 20 prêmios, tem air fryer, liquidificador, sanduicheira e muito mais. Você não paga nada a mais: comprou o gás, participa. Ano novo, cozinha nova!\n\nFaça seu pedido com a FamaGás e participe.\n\n📞 Peça seu gás: 0800 010 9669 (ligação grátis) ou pelo WhatsApp.\n🗓️ Sorteio em 05/01/2027 · 20 prêmios · R$ 3 mil em prêmios.\nRegulamento: famagas.com.br/chama-da-sorte · Imagens ilustrativas.\n\nEsta promoção não é patrocinada, apoiada, administrada ou associada ao Instagram.\n\n#famagas #chamadasorte #promoção #gasdecozinha #sorteio",
+  "imagens": [
+   "posts/2026-12-05-reels-real-chama-100-numeros/reel.mp4",
+   "posts/2026-12-05-reels-real-chama-100-numeros/capa.jpg"
+  ],
+  "video": "posts/2026-12-05-reels-real-chama-100-numeros/reel.mp4",
+  "capa": "posts/2026-12-05-reels-real-chama-100-numeros/capa.jpg",
+  "agendado_para": "2026-12-05T18:30:00-03:00",
+  "aprovado": true,
+  "layout": "reels",
+  "lote": "videos-reais-1"
  },
  {
   "id": "2026-12-09-reels-peterson-03-20-familias",
