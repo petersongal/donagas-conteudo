@@ -1,7 +1,7 @@
 {
  "conta": "appdonagas",
- "gerado_em": "2026-11-29T07:56:54.568Z",
- "ultima_coleta": "2026-11-29T07:00:11.792Z",
+ "gerado_em": "2026-11-29T18:17:40.018Z",
+ "ultima_coleta": "2026-11-29T16:30:02.107Z",
  "seguidores_hist": [
   {
    "d": "2026-11-10",
@@ -163,7 +163,7 @@
     "comments": 2,
     "total_interactions": 4
    },
-   "metricas_em": "2026-11-28T09:15:10.929+00:00"
+   "metricas_em": "2026-11-29T10:15:16.342+00:00"
   },
   {
    "id": "2026-11-06-feed-pague-na-entrega",
@@ -182,7 +182,7 @@
     "comments": 2,
     "total_interactions": 4
    },
-   "metricas_em": "2026-11-28T06:00:15.013+00:00"
+   "metricas_em": "2026-11-29T10:15:14.953+00:00"
   },
   {
    "id": "2026-11-06-feed-receita-feijao",
@@ -201,7 +201,7 @@
     "comments": 0,
     "total_interactions": 2
    },
-   "metricas_em": "2026-11-28T12:15:11.308+00:00"
+   "metricas_em": "2026-11-29T16:30:13.305+00:00"
   },
   {
    "id": "2026-11-07-story-0830",
@@ -299,7 +299,7 @@
     "comments": 1,
     "total_interactions": 5
    },
-   "metricas_em": "2026-11-28T12:15:11.808+00:00"
+   "metricas_em": "2026-11-29T16:30:13.663+00:00"
   },
   {
    "id": "2026-11-08-feed-troca-ou-completo",
@@ -318,7 +318,7 @@
     "comments": 0,
     "total_interactions": 4
    },
-   "metricas_em": "2026-11-28T09:15:10.236+00:00"
+   "metricas_em": "2026-11-29T10:15:15.723+00:00"
   },
   {
    "id": "2026-11-08-feed-faq-marca",
@@ -367,7 +367,7 @@
     "comments": 0,
     "total_interactions": 3
    },
-   "metricas_em": "2026-11-28T12:15:12.133+00:00"
+   "metricas_em": "2026-11-29T16:30:14.036+00:00"
   },
   {
    "id": "2026-11-09-feed-economia",
@@ -386,7 +386,7 @@
     "comments": 0,
     "total_interactions": 1
    },
-   "metricas_em": "2026-11-28T09:15:11.272+00:00"
+   "metricas_em": "2026-11-29T13:15:13.858+00:00"
   },
   {
    "id": "2026-11-09-feed-passo-baixar",
@@ -460,7 +460,7 @@
     "comments": 0,
     "total_interactions": 3
    },
-   "metricas_em": "2026-11-28T12:15:12.596+00:00"
+   "metricas_em": "2026-11-29T16:30:14.567+00:00"
   },
   {
    "id": "2026-11-12-reels-botijao-deitado",
@@ -669,7 +669,7 @@
     "comments": 0,
     "total_interactions": 1
    },
-   "metricas_em": "2026-11-28T09:15:12.584+00:00"
+   "metricas_em": "2026-11-29T13:15:15.163+00:00"
   },
   {
    "id": "2026-11-14-reels-crepioca",
@@ -745,7 +745,7 @@
     "total_interactions": 4,
     "ig_reels_avg_watch_time": 5023
    },
-   "metricas_em": "2026-11-28T09:15:11.633+00:00"
+   "metricas_em": "2026-11-29T13:15:14.321+00:00"
   },
   {
    "id": "2026-11-15-story-0830-v2",
@@ -801,7 +801,7 @@
     "total_interactions": 3,
     "ig_reels_avg_watch_time": 5249
    },
-   "metricas_em": "2026-11-28T06:00:14.193+00:00"
+   "metricas_em": "2026-11-29T10:15:13.467+00:00"
   },
   {
    "id": "2026-11-16-story-0830-v2",
@@ -913,7 +913,7 @@
     "total_interactions": 2,
     "ig_reels_avg_watch_time": 34840
    },
-   "metricas_em": "2026-11-28T06:00:14.68+00:00"
+   "metricas_em": "2026-11-29T10:15:13.997+00:00"
   },
   {
    "id": "2026-11-18-story-0830-v2",
@@ -1154,7 +1154,7 @@
     "total_interactions": 1,
     "ig_reels_avg_watch_time": 6289
    },
-   "metricas_em": "2026-11-28T12:15:10.154+00:00"
+   "metricas_em": "2026-11-29T13:15:17.537+00:00"
   },
   {
    "id": "2026-11-22-story-0830-v2",
@@ -1297,15 +1297,15 @@
    "permalink": "https://www.instagram.com/reel/DgI-tmRNQRS/",
    "metricas": {
     "likes": 2,
-    "reach": 12,
+    "reach": 13,
     "saved": 0,
-    "views": 13,
+    "views": 14,
     "shares": 0,
     "comments": 0,
     "total_interactions": 2,
-    "ig_reels_avg_watch_time": 3577
+    "ig_reels_avg_watch_time": 3368
    },
-   "metricas_em": "2026-11-28T12:15:10.884+00:00"
+   "metricas_em": "2026-11-29T16:30:12.338+00:00"
   },
   {
    "id": "2026-11-25-story-0830-v2",
@@ -1333,15 +1333,15 @@
    "status": "publicado",
    "permalink": "https://www.instagram.com/p/DgKv_-dE6qd/",
    "metricas": {
-    "likes": 1,
-    "reach": 7,
+    "likes": 2,
+    "reach": 9,
     "saved": 0,
-    "views": 17,
+    "views": 20,
     "shares": 0,
     "comments": 0,
-    "total_interactions": 1
+    "total_interactions": 2
    },
-   "metricas_em": "2026-11-28T09:15:12.025+00:00"
+   "metricas_em": "2026-11-29T13:15:14.718+00:00"
   },
   {
    "id": "2026-11-25-reels-cuscuz-na-cuscuzeira",
