@@ -1,0 +1,243 @@
+{
+ "d1": {
+  "marca": "dona",
+  "arquivo": "DonaGas-PinkFriday-4-ninguem-lembrou",
+  "hook": "Black Friday|e do seu gás, ninguém lembrou?",
+  "hook_t": 3.2,
+  "hl": [
+   "pink",
+   "friday",
+   "15",
+   "reais",
+   "desconto",
+   "guardado",
+   "novembro",
+   "agora",
+   "dona gás",
+   "lembrou"
+  ],
+  "end": [
+   "R$ 15 OFF no gás",
+   "Baixe o app Dona Gás",
+   "Link na bio · comente APP",
+   "Pink Friday: só até 30/11"
+  ],
+  "fix": {
+   "4": "friday,",
+   "10": "lembrou.",
+   "15": "lembrou!",
+   "19": "friday.",
+   "21": "agora,",
+   "35": "compra.",
+   "38": "melhor,",
+   "43": "agora.",
+   "48": "guardado.",
+   "52": "acabar,",
+   "57": "lá.",
+   "65": "novembro,",
+   "68": "agora!"
+  }
+ },
+ "d2": {
+  "marca": "dona",
+  "arquivo": "DonaGas-PinkFriday-5-nao-compre-gas-hoje",
+  "hook": "Não compre gás hoje!|(sério)",
+  "hook_t": 2.6,
+  "fix": {
+   "23": "Dona",
+   "35": "você.",
+   "38": "melhor,"
+  },
+  "hl": [
+   "pink",
+   "friday",
+   "15",
+   "reais",
+   "desconto",
+   "guardado",
+   "novembro",
+   "baixa",
+   "baixe",
+   "dona gás",
+   "hoje"
+  ],
+  "end": [
+   "R$ 15 OFF no gás",
+   "Baixe o app Dona Gás",
+   "Link na bio · comente APP",
+   "Pink Friday: só até 30/11"
+  ]
+ },
+ "f1": {
+  "marca": "fama",
+  "arquivo": "FamaGas-Real-01-gas-nao-tem-cheiro",
+  "hook": "O gás não tem cheiro|você sabia?",
+  "hook_t": 2.6,
+  "end": [
+   "0800 010 9669",
+   "WhatsApp e ligação grátis",
+   "Siga @famagas_"
+  ]
+ },
+ "f2": {
+  "marca": "fama",
+  "arquivo": "FamaGas-Real-02-nao-acenda-a-luz",
+  "hook": "Cheiro de gás?|o erro que quase todo mundo comete",
+  "hook_t": 3.0,
+  "fix": {
+   "23": "NÃÃÃO!",
+   "65": "193."
+  },
+  "end": [
+   "0800 010 9669",
+   "WhatsApp e ligação grátis",
+   "Siga @famagas_"
+  ]
+ },
+ "f3": {
+  "marca": "fama",
+  "arquivo": "FamaGas-Real-03-botijao-deitado",
+  "hook": "Botijão deitado?|nunca faça isso",
+  "hook_t": 2.8,
+  "end": [
+   "0800 010 9669",
+   "WhatsApp e ligação grátis",
+   "Siga @famagas_"
+  ]
+ },
+ "f4": {
+  "marca": "fama",
+  "arquivo": "FamaGas-Real-04-mangueira-vencida",
+  "hook": "Sua mangueira venceu?|confira agora",
+  "hook_t": 3.0,
+  "fix": {
+   "0": "Você",
+   "11": "validade",
+   "18": "agora?",
+   "22": "fogão",
+   "27": "mangueira.",
+   "38": "anos.",
+   "41": "reseca,",
+   "42": "racha",
+   "44": "pior,",
+   "47": "gás.",
+   "49": "aí,",
+   "52": "sua?",
+   "62": "nela."
+  },
+  "end": [
+   "0800 010 9669",
+   "WhatsApp e ligação grátis",
+   "Siga @famagas_"
+  ]
+ },
+ "f5": {
+  "marca": "fama",
+  "arquivo": "FamaGas-Real-05-teste-do-fosforo",
+  "hook": "Fósforo no gás?|pare agora!",
+  "hook_t": 2.6,
+  "end": [
+   "0800 010 9669",
+   "WhatsApp e ligação grátis",
+   "Siga @famagas_"
+  ]
+ },
+ "f6": {
+  "marca": "fama",
+  "arquivo": "FamaGas-Real-06-chama-da-sorte-100-numeros",
+  "hook": "100 números da sorte|e você nem sabe?",
+  "hook_t": 3.0,
+  "fix": {
+   "21": "Sorte"
+  },
+  "end": [
+   "Chama da Sorte",
+   "Comprou gás na FamaGás, participa",
+   "Sorteio em 05/01/2027",
+   "0800 010 9669"
+  ]
+ },
+ "f7": {
+  "marca": "fama",
+  "arquivo": "FamaGas-Real-07-chama-da-sorte-dobre-a-chance",
+  "hook": "Dobre sua chance|sem gastar 1 real a mais",
+  "hook_t": 3.0,
+  "fix": {
+   "7": "uma",
+   "8": "air",
+   "17": "Chama",
+   "19": "Sorte,",
+   "50": "Faça",
+   "61": "Chama",
+   "63": "Sorte"
+  },
+  "end": [
+   "Chama da Sorte",
+   "Comprou gás na FamaGás, participa",
+   "Sorteio em 05/01/2027",
+   "0800 010 9669"
+  ]
+ },
+ "d3": {
+  "marca": "dona",
+  "arquivo": "DonaGas-Real-01-roleta-quanto-ela-da",
+  "hook": "Quanto você ganha?|vou girar a roleta",
+  "hook_t": 3.0,
+  "fix": {
+   "0": "Eu",
+   "15": "dá.",
+   "17": "aí,",
+   "20": "ganha,",
+   "28": "desconto.",
+   "34": "Gás,",
+   "52": "só.",
+   "73": "gás.",
+   "75": "girar?",
+   "77": "aqui,",
+   "78": "roleta,",
+   "84": "link."
+  },
+  "end": [
+   "Comente ROLETA",
+   "e receba o link no direct",
+   "Baixe o app Dona Gás"
+  ]
+ },
+ "d4": {
+  "marca": "dona",
+  "arquivo": "DonaGas-Real-02-roleta-quanto-voce-ganharia",
+  "hook": "R$ 10 a R$ 25 OFF|quanto você ganharia?",
+  "hook_t": 3.0,
+  "end": [
+   "Comente ROLETA",
+   "e receba o link no direct",
+   "Baixe o app Dona Gás"
+  ]
+ },
+ "d6": {
+  "marca": "dona",
+  "arquivo": "DonaGas-Real-03-tres-tipos-de-pessoa",
+  "hook": "3 tipos de pessoa|quando o gás acaba",
+  "hook_t": 3.0,
+  "fix": {
+   "9": "A que",
+   "19": "A que"
+  },
+  "end": [
+   "Baixe o app Dona Gás",
+   "Compare preços e peça em poucos toques",
+   "Link na bio · comente APP"
+  ]
+ },
+ "r1": {
+  "marca": "dona",
+  "arquivo": "DonaGas-Real-04-comenta-roleta",
+  "hook": "Quer desconto no gás?|R$ 10 a R$ 25 na roleta",
+  "hook_t": 2.2,
+  "end": [
+   "Comente ROLETA",
+   "e receba o link no direct",
+   "Baixe o app Dona Gás"
+  ]
+ }
+}
