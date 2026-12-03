@@ -116,7 +116,8 @@ class FX:
         k = ease_out_back((t - it['t0'])/0.3) if t - it['t0'] < 0.3 else 1
         out = 1 - ease((t - (it['t1']-0.15))/0.15) if t > it['t1'] - 0.15 else 1
         rr = max(8, int(R*min(k, 1.15)*(0.7+0.3*out)))
-        s = 900; crop = camimg.crop((540 - s//2, 800 - s//2, 540 + s//2, 800 + s//2)).resize((2*rr, 2*rr))
+        f = camimg.width / W; s = int(900*f); cxs, cys = int(540*f), int(800*f)
+        crop = camimg.crop((cxs - s//2, cys - s//2, cxs + s//2, cys + s//2)).resize((2*rr, 2*rr), Image.LANCZOS)
         m = Image.new('L', (2*rr, 2*rr), 0); ImageDraw.Draw(m).ellipse((0, 0, 2*rr-1, 2*rr-1), fill=255)
         ring = Image.new('RGBA', (2*rr+24, 2*rr+24), (0, 0, 0, 0)); ImageDraw.Draw(ring).ellipse((0, 0, 2*rr+23, 2*rr+23), fill=(255, 255, 255, 255))
         bg.alpha_composite(self.shadow(ring, 12, 0.35), (cx-rr-12-24, cy-rr-12-24))

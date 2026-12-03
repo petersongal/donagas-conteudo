@@ -66,7 +66,7 @@ for s, e in keepA:
 final = [q for q in final if q[1] - q[0] > 0.04]
 
 tmp = f'tmp_{name}'; shutil.rmtree(tmp, ignore_errors=True); os.makedirs(tmp)
-subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', src, '-map', '0:v:0', '-vf', 'hflip,fps=30,scale=1080:1920', '-q:v', '3', f'{tmp}/s%05d.jpg'], check=True)
+subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', src, '-map', '0:v:0', '-vf', "hflip,fps=30,scale='if(gte(ih,2880),1620,1080)':'if(gte(ih,2880),2880,1920)':flags=lanczos", '-qmin', '1', '-q:v', '1', f'{tmp}/s%05d.jpg'], check=True)
 NF = len(glob.glob(f'{tmp}/s*.jpg'))
 subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', src, '-map', '0:a:0', '-ac', '1', '-ar', str(SR), f'{tmp}/a.wav'], check=True)
 a_raw, _ = sf.read(f'{tmp}/a.wav')

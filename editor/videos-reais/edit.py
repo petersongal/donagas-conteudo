@@ -185,11 +185,13 @@ def frame(i):
 @lru_cache(maxsize=4)
 def load_cam(k): return Image.open(f'cam/{name}/f{k:05d}.jpg').convert('RGB')
 def cam_frame(k, t):
-    im = load_cam(max(1, k)); z = zoom_at(t)
-    if z == 1.0: return im
-    cw, chh = int(W/z), int(H/z); cx = W//2; cy = int(H*0.42)
-    x0 = max(0, min(W-cw, cx - cw//2)); y0 = max(0, min(H-chh, cy - chh//2))
-    return im.crop((x0, y0, x0+cw, y0+chh)).resize((W, H), Image.BILINEAR)
+    # qualidade (03/12/2026): os quadros da câmera vêm em resolução maior (1620x2880 quando o iPhone grava em 4K);
+    # o zoom recorta dessa imagem grande e só então reduz para 1080x1920 (LANCZOS), sem ampliar pixels.
+    im = load_cam(max(1, k)); z = zoom_at(t); IW, IH = im.size
+    if z == 1.0: return im if (IW, IH) == (W, H) else im.resize((W, H), Image.LANCZOS)
+    cw, chh = int(IW/z), int(IH/z); cx = IW//2; cy = int(IH*0.42)
+    x0 = max(0, min(IW-cw, cx - cw//2)); y0 = max(0, min(IH-chh, cy - chh//2))
+    return im.crop((x0, y0, x0+cw, y0+chh)).resize((W, H), Image.LANCZOS)
 
 # ---------------- áudio ----------------
 def audio():
@@ -224,7 +226,7 @@ if __name__ == '__main__':
     audio()
     out = f"saida/{S['arquivo']}.mp4"
     p = subprocess.Popen(['ffmpeg', '-v', 'error', '-y', '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-s', f'{W}x{H}', '-r', str(FPS), '-i', '-',
-                          '-i', f'aud/{name}.wav', '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '21', '-maxrate', '8M', '-bufsize', '16M',
+                          '-i', f'aud/{name}.wav', '-c:v', 'libx264', '-preset', 'slow', '-crf', '17', '-maxrate', '20M', '-bufsize', '40M', '-profile:v', 'high', '-tune', 'film', '-g', '60',
                           '-pix_fmt', 'yuv420p', '-c:a', 'aac', '-b:a', '192k', '-shortest', '-movflags', '+faststart', out], stdin=subprocess.PIPE)
     for i in range(int(DUR*FPS)):
         p.stdin.write(frame(i).tobytes())
