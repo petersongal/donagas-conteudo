@@ -1,7 +1,7 @@
 {
  "conta": "appdonagas",
- "gerado_em": "2026-12-06T00:33:59.834Z",
- "ultima_coleta": "2026-12-05T23:00:09.220Z",
+ "gerado_em": "2026-12-06T08:10:39.096Z",
+ "ultima_coleta": "2026-12-06T05:30:07.948Z",
  "seguidores_hist": [
   {
    "d": "2026-11-10",
@@ -130,6 +130,11 @@
   },
   {
    "d": "2026-12-05",
+   "seguidores": 999,
+   "posts": 90
+  },
+  {
+   "d": "2026-12-06",
    "seguidores": 999,
    "posts": 90
   }
@@ -811,7 +816,7 @@
     "comments": 0,
     "total_interactions": 1
    },
-   "metricas_em": "2026-12-04T13:00:14.058+00:00"
+   "metricas_em": "2026-12-06T02:15:10.436+00:00"
   },
   {
    "id": "2026-11-16-reels-arroz-sobras",
@@ -867,7 +872,7 @@
     "comments": 2,
     "total_interactions": 5
    },
-   "metricas_em": "2026-12-04T16:00:15.162+00:00"
+   "metricas_em": "2026-12-06T05:30:15.766+00:00"
   },
   {
    "id": "2026-11-17-reels-so-quem-ficou-sem-gas",
@@ -999,7 +1004,7 @@
     "total_interactions": 4,
     "ig_reels_avg_watch_time": 4702
    },
-   "metricas_em": "2026-12-04T19:00:18.406+00:00"
+   "metricas_em": "2026-12-06T05:30:17.084+00:00"
   },
   {
    "id": "2026-11-19-story-0830-v2",
@@ -1260,7 +1265,7 @@
     "total_interactions": 1,
     "ig_reels_avg_watch_time": 1925
    },
-   "metricas_em": "2026-12-04T13:00:14.625+00:00"
+   "metricas_em": "2026-12-06T02:15:10.837+00:00"
   },
   {
    "id": "2026-11-22-feed-frases-de-mae-na-cozinha",
@@ -1279,7 +1284,7 @@
     "comments": 0,
     "total_interactions": 1
    },
-   "metricas_em": "2026-12-04T13:00:15.065+00:00"
+   "metricas_em": "2026-12-06T02:15:11.239+00:00"
   },
   {
    "id": "2026-11-24-story-0830-v2",
@@ -1308,14 +1313,14 @@
    "permalink": "https://www.instagram.com/p/DgILMpjkig_/",
    "metricas": {
     "likes": 1,
-    "reach": 13,
+    "reach": 15,
     "saved": 0,
-    "views": 29,
+    "views": 32,
     "shares": 0,
     "comments": 0,
     "total_interactions": 1
    },
-   "metricas_em": "2026-12-04T19:00:17.963+00:00"
+   "metricas_em": "2026-12-06T05:30:16.676+00:00"
   },
   {
    "id": "2026-11-24-reels-anote-a-data",
@@ -1391,7 +1396,7 @@
     "total_interactions": 2,
     "ig_reels_avg_watch_time": 5767
    },
-   "metricas_em": "2026-12-04T16:00:13.85+00:00"
+   "metricas_em": "2026-12-06T02:15:11.627+00:00"
   },
   {
    "id": "2026-11-26-story-0830-v2",
@@ -1447,7 +1452,7 @@
     "total_interactions": 1,
     "ig_reels_avg_watch_time": 3718
    },
-   "metricas_em": "2026-12-04T16:00:14.726+00:00"
+   "metricas_em": "2026-12-06T05:30:15.35+00:00"
   },
   {
    "id": "2026-11-27-story-0830-v2",
@@ -1476,15 +1481,15 @@
    "permalink": "https://www.instagram.com/reel/DgQs_0ICjPz/",
    "metricas": {
     "likes": 16,
-    "reach": 118,
+    "reach": 120,
     "saved": 0,
-    "views": 161,
+    "views": 163,
     "shares": 7,
     "comments": 1,
     "total_interactions": 26,
-    "ig_reels_avg_watch_time": 10199
+    "ig_reels_avg_watch_time": 10305
    },
-   "metricas_em": "2026-12-04T16:00:15.709+00:00"
+   "metricas_em": "2026-12-06T05:30:16.218+00:00"
   },
   {
    "id": "2026-11-28-reels-pink-friday-air-fryer",
@@ -1504,7 +1509,7 @@
     "total_interactions": 22,
     "ig_reels_avg_watch_time": 8105
    },
-   "metricas_em": "2026-12-04T16:00:14.318+00:00"
+   "metricas_em": "2026-12-06T02:15:11.984+00:00"
   },
   {
    "id": "2026-11-29-reels-pink-friday-quinze-reais-seus",
