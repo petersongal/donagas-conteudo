@@ -1,7 +1,7 @@
 {
  "conta": "famagas_",
- "gerado_em": "2026-12-05T21:21:00.808Z",
- "ultima_coleta": "2026-12-05T21:20:02.766+00:00",
+ "gerado_em": "2026-12-06T00:35:22.008Z",
+ "ultima_coleta": "2026-12-06T00:35:03.574+00:00",
  "seguidores_hist": [
   {
    "d": "2026-11-11",
@@ -172,7 +172,7 @@
     "comments": 1,
     "total_interactions": 6
    },
-   "metricas_em": "2026-12-05T19:35:04.247+00:00",
+   "metricas_em": "2026-12-05T22:40:03.067+00:00",
    "erro": null,
    "palavras": {}
   },
@@ -195,7 +195,7 @@
     "comments": 1,
     "total_interactions": 12
    },
-   "metricas_em": "2026-12-05T18:55:04.63+00:00",
+   "metricas_em": "2026-12-05T22:00:05.278+00:00",
    "erro": null,
    "palavras": {}
   },
@@ -218,7 +218,7 @@
     "comments": 8,
     "total_interactions": 43
    },
-   "metricas_em": "2026-12-05T19:10:02.537+00:00",
+   "metricas_em": "2026-12-05T22:15:04.188+00:00",
    "erro": null,
    "palavras": {
     "canal": 3
@@ -243,7 +243,7 @@
     "comments": 1,
     "total_interactions": 7
    },
-   "metricas_em": "2026-12-05T20:15:03.142+00:00",
+   "metricas_em": "2026-12-05T23:15:05.459+00:00",
    "erro": null,
    "palavras": {}
   },
@@ -281,7 +281,7 @@
     "comments": 0,
     "total_interactions": 4
    },
-   "metricas_em": "2026-12-05T20:10:03.757+00:00",
+   "metricas_em": "2026-12-05T23:15:04.56+00:00",
    "erro": null,
    "palavras": {}
   },
@@ -319,7 +319,7 @@
     "comments": 7,
     "total_interactions": 14
    },
-   "metricas_em": "2026-12-05T18:55:04.913+00:00",
+   "metricas_em": "2026-12-05T22:00:05.589+00:00",
    "erro": null,
    "palavras": {
     "canal": 3
@@ -359,7 +359,7 @@
     "comments": 2,
     "total_interactions": 5
    },
-   "metricas_em": "2026-12-05T19:15:03.319+00:00",
+   "metricas_em": "2026-12-05T22:15:04.389+00:00",
    "erro": null,
    "palavras": {
     "receita": 1
@@ -399,7 +399,7 @@
     "comments": 0,
     "total_interactions": 2
    },
-   "metricas_em": "2026-12-05T19:35:03.407+00:00",
+   "metricas_em": "2026-12-05T22:40:02.755+00:00",
    "erro": null,
    "palavras": {}
   },
@@ -437,7 +437,7 @@
     "comments": 3,
     "total_interactions": 5
    },
-   "metricas_em": "2026-12-05T19:45:03.459+00:00",
+   "metricas_em": "2026-12-05T22:45:04.562+00:00",
    "erro": null,
    "palavras": {
     "receita": 1
@@ -477,7 +477,7 @@
     "comments": 2,
     "total_interactions": 6
    },
-   "metricas_em": "2026-12-05T20:10:02.644+00:00",
+   "metricas_em": "2026-12-05T23:10:04.758+00:00",
    "erro": null,
    "palavras": {
     "canal": 1
@@ -517,7 +517,7 @@
     "comments": 2,
     "total_interactions": 6
    },
-   "metricas_em": "2026-12-05T20:10:02.869+00:00",
+   "metricas_em": "2026-12-05T23:10:04.982+00:00",
    "erro": null,
    "palavras": {
     "receita": 1
@@ -557,7 +557,7 @@
     "comments": 0,
     "total_interactions": 4
    },
-   "metricas_em": "2026-12-05T19:30:02.354+00:00",
+   "metricas_em": "2026-12-05T22:35:03.17+00:00",
    "erro": null,
    "palavras": {}
   },
@@ -595,7 +595,7 @@
     "comments": 0,
     "total_interactions": 1
    },
-   "metricas_em": "2026-12-05T20:10:03.127+00:00",
+   "metricas_em": "2026-12-05T23:15:03.742+00:00",
    "erro": null,
    "palavras": {}
   },
@@ -633,7 +633,7 @@
     "comments": 0,
     "total_interactions": 2
    },
-   "metricas_em": "2026-12-05T18:55:05.166+00:00",
+   "metricas_em": "2026-12-05T22:00:05.882+00:00",
    "erro": null,
    "palavras": {}
   },
@@ -671,7 +671,7 @@
     "comments": 0,
     "total_interactions": 4
    },
-   "metricas_em": "2026-12-05T19:45:04.793+00:00",
+   "metricas_em": "2026-12-05T22:50:03.246+00:00",
    "erro": null,
    "palavras": {}
   },
@@ -709,7 +709,7 @@
     "comments": 0,
     "total_interactions": 6
    },
-   "metricas_em": "2026-12-05T19:35:05.18+00:00",
+   "metricas_em": "2026-12-05T22:40:03.326+00:00",
    "erro": null,
    "palavras": {}
   },
@@ -747,7 +747,7 @@
     "comments": 0,
     "total_interactions": 2
    },
-   "metricas_em": "2026-12-05T20:10:02.407+00:00",
+   "metricas_em": "2026-12-05T23:10:04.564+00:00",
    "erro": null,
    "palavras": {}
   },
@@ -785,7 +785,7 @@
     "comments": 0,
     "total_interactions": 1
    },
-   "metricas_em": "2026-12-05T20:10:03.448+00:00",
+   "metricas_em": "2026-12-05T23:15:04.199+00:00",
    "erro": null,
    "palavras": {}
   },
@@ -823,7 +823,7 @@
     "comments": 0,
     "total_interactions": 1
    },
-   "metricas_em": "2026-12-05T20:20:03.172+00:00",
+   "metricas_em": "2026-12-05T23:25:03.148+00:00",
    "erro": null,
    "palavras": {}
   },
@@ -870,7 +870,7 @@
     "total_interactions": 15,
     "ig_reels_avg_watch_time": 3270
    },
-   "metricas_em": "2026-12-05T18:55:04.423+00:00",
+   "metricas_em": "2026-12-05T22:00:04.946+00:00",
    "erro": null,
    "palavras": {}
   },
@@ -893,7 +893,7 @@
     "comments": 0,
     "total_interactions": 3
    },
-   "metricas_em": "2026-12-05T20:35:04.016+00:00",
+   "metricas_em": "2026-12-05T23:40:02.177+00:00",
    "erro": null,
    "palavras": {}
   },
@@ -931,7 +931,7 @@
     "comments": 0,
     "total_interactions": 2
    },
-   "metricas_em": "2026-12-05T20:15:03.361+00:00",
+   "metricas_em": "2026-12-05T23:15:05.701+00:00",
    "erro": null,
    "palavras": {}
   },
@@ -978,7 +978,7 @@
     "total_interactions": 12,
     "ig_reels_avg_watch_time": 4861
    },
-   "metricas_em": "2026-12-05T18:20:02.263+00:00",
+   "metricas_em": "2026-12-06T00:30:03.317+00:00",
    "erro": null,
    "palavras": {}
   },
@@ -1001,7 +1001,7 @@
     "comments": 0,
     "total_interactions": 3
    },
-   "metricas_em": "2026-12-05T20:15:03.559+00:00",
+   "metricas_em": "2026-12-05T23:20:02.902+00:00",
    "erro": null,
    "palavras": {}
   },
@@ -1039,7 +1039,7 @@
     "comments": 0,
     "total_interactions": 25
    },
-   "metricas_em": "2026-12-05T19:25:03.289+00:00",
+   "metricas_em": "2026-12-05T22:25:04.45+00:00",
    "erro": null,
    "palavras": {}
   },
@@ -1086,7 +1086,7 @@
     "total_interactions": 7,
     "ig_reels_avg_watch_time": 6061
    },
-   "metricas_em": "2026-12-05T21:20:02.49+00:00",
+   "metricas_em": "2026-12-06T00:20:03.212+00:00",
    "erro": null,
    "palavras": {
     "receita": 1
@@ -1111,7 +1111,7 @@
     "comments": 0,
     "total_interactions": 2
    },
-   "metricas_em": "2026-12-05T20:10:02.179+00:00",
+   "metricas_em": "2026-12-05T23:10:04.307+00:00",
    "erro": null,
    "palavras": {}
   },
@@ -1149,7 +1149,7 @@
     "comments": 0,
     "total_interactions": 1
    },
-   "metricas_em": "2026-12-05T18:25:04.139+00:00",
+   "metricas_em": "2026-12-06T00:35:03.574+00:00",
    "erro": null,
    "palavras": {}
   },
@@ -1196,7 +1196,7 @@
     "total_interactions": 11,
     "ig_reels_avg_watch_time": 5096
    },
-   "metricas_em": "2026-12-05T20:30:02.108+00:00",
+   "metricas_em": "2026-12-05T23:30:03.456+00:00",
    "erro": null,
    "palavras": {}
   },
@@ -1219,7 +1219,7 @@
     "comments": 0,
     "total_interactions": 1
    },
-   "metricas_em": "2026-12-05T18:50:03.2+00:00",
+   "metricas_em": "2026-12-05T21:55:03.833+00:00",
    "erro": null,
    "palavras": {}
   },
@@ -1257,7 +1257,7 @@
     "comments": 0,
     "total_interactions": 1
    },
-   "metricas_em": "2026-12-05T21:20:02.766+00:00",
+   "metricas_em": "2026-12-06T00:25:03.468+00:00",
    "erro": null,
    "palavras": {}
   },
@@ -1304,7 +1304,7 @@
     "total_interactions": 6,
     "ig_reels_avg_watch_time": 5143
    },
-   "metricas_em": "2026-12-05T20:25:03.876+00:00",
+   "metricas_em": "2026-12-05T23:30:02.897+00:00",
    "erro": null,
    "palavras": {}
   },
@@ -1327,7 +1327,7 @@
     "comments": 0,
     "total_interactions": 1
    },
-   "metricas_em": "2026-12-05T18:25:03.923+00:00",
+   "metricas_em": "2026-12-06T00:35:03.348+00:00",
    "erro": null,
    "palavras": {}
   },
@@ -1365,7 +1365,7 @@
     "comments": 0,
     "total_interactions": 1
    },
-   "metricas_em": "2026-12-05T20:35:04.908+00:00",
+   "metricas_em": "2026-12-05T23:40:03.095+00:00",
    "erro": null,
    "palavras": {}
   },
@@ -1412,7 +1412,7 @@
     "total_interactions": 4,
     "ig_reels_avg_watch_time": 4873
    },
-   "metricas_em": "2026-12-05T20:05:03.745+00:00",
+   "metricas_em": "2026-12-05T23:10:03.745+00:00",
    "erro": null,
    "palavras": {}
   },
@@ -1435,7 +1435,7 @@
     "comments": 0,
     "total_interactions": 1
    },
-   "metricas_em": "2026-12-05T21:15:04.249+00:00",
+   "metricas_em": "2026-12-06T00:20:02.985+00:00",
    "erro": null,
    "palavras": {}
   },
@@ -1473,7 +1473,7 @@
     "comments": 0,
     "total_interactions": 1
    },
-   "metricas_em": "2026-12-05T20:30:01.889+00:00",
+   "metricas_em": "2026-12-05T23:30:03.214+00:00",
    "erro": null,
    "palavras": {}
   },
@@ -1520,7 +1520,7 @@
     "total_interactions": 2,
     "ig_reels_avg_watch_time": 9126
    },
-   "metricas_em": "2026-12-05T18:50:02.866+00:00",
+   "metricas_em": "2026-12-05T21:55:03.576+00:00",
    "erro": null,
    "palavras": {}
   },
@@ -1543,7 +1543,7 @@
     "comments": 0,
     "total_interactions": 3
    },
-   "metricas_em": "2026-12-05T20:35:04.675+00:00",
+   "metricas_em": "2026-12-05T23:40:02.783+00:00",
    "erro": null,
    "palavras": {}
   },
@@ -1605,7 +1605,7 @@
     "total_interactions": 7,
     "ig_reels_avg_watch_time": 5293
    },
-   "metricas_em": "2026-12-05T18:35:03.517+00:00",
+   "metricas_em": "2026-12-05T21:40:02.741+00:00",
    "erro": null,
    "palavras": {}
   },
@@ -1628,7 +1628,7 @@
     "comments": 0,
     "total_interactions": 1
    },
-   "metricas_em": "2026-12-05T20:25:03.628+00:00",
+   "metricas_em": "2026-12-05T23:30:02.646+00:00",
    "erro": null,
    "palavras": {}
   },
@@ -1660,7 +1660,7 @@
     "total_interactions": 1,
     "ig_reels_avg_watch_time": 3863
    },
-   "metricas_em": "2026-12-05T21:10:04.363+00:00",
+   "metricas_em": "2026-12-06T00:15:03.789+00:00",
    "erro": null,
    "palavras": {}
   },
@@ -1692,7 +1692,7 @@
     "total_interactions": 9,
     "ig_reels_avg_watch_time": 2956
    },
-   "metricas_em": "2026-12-05T20:35:04.418+00:00",
+   "metricas_em": "2026-12-05T23:40:02.471+00:00",
    "erro": null,
    "palavras": {}
   },
@@ -1716,15 +1716,15 @@
    "permalink": "https://www.instagram.com/reel/DgBMw97iQtC/",
    "metricas": {
     "likes": 2,
-    "reach": 148,
+    "reach": 149,
     "saved": 1,
-    "views": 187,
+    "views": 188,
     "shares": 0,
     "comments": 0,
     "total_interactions": 4,
-    "ig_reels_avg_watch_time": 6207
+    "ig_reels_avg_watch_time": 6255
    },
-   "metricas_em": "2026-12-05T20:20:03.436+00:00",
+   "metricas_em": "2026-12-05T23:25:03.449+00:00",
    "erro": null,
    "palavras": {}
   },
@@ -1756,7 +1756,7 @@
     "total_interactions": 6,
     "ig_reels_avg_watch_time": 3450
    },
-   "metricas_em": "2026-12-05T19:45:03.219+00:00",
+   "metricas_em": "2026-12-05T22:45:04.236+00:00",
    "erro": null,
    "palavras": {}
   },
@@ -1805,7 +1805,7 @@
     "total_interactions": 6,
     "ig_reels_avg_watch_time": 6550
    },
-   "metricas_em": "2026-12-05T20:30:02.399+00:00",
+   "metricas_em": "2026-12-05T23:30:03.693+00:00",
    "erro": null,
    "palavras": {}
   },
@@ -1837,7 +1837,7 @@
     "total_interactions": 1,
     "ig_reels_avg_watch_time": 3398
    },
-   "metricas_em": "2026-12-05T18:50:02.543+00:00",
+   "metricas_em": "2026-12-05T21:55:03.311+00:00",
    "erro": null,
    "palavras": {}
   },
@@ -1886,7 +1886,7 @@
     "total_interactions": 4,
     "ig_reels_avg_watch_time": 28073
    },
-   "metricas_em": "2026-12-05T18:55:04.143+00:00",
+   "metricas_em": "2026-12-05T22:00:04.661+00:00",
    "erro": null,
    "palavras": {}
   },
@@ -1935,7 +1935,7 @@
     "total_interactions": 6,
     "ig_reels_avg_watch_time": 4847
    },
-   "metricas_em": "2026-12-05T18:20:02.672+00:00",
+   "metricas_em": "2026-12-06T00:30:03.686+00:00",
    "erro": null,
    "palavras": {}
   },
@@ -1984,7 +1984,7 @@
     "total_interactions": 6,
     "ig_reels_avg_watch_time": 6328
    },
-   "metricas_em": "2026-12-05T18:45:03.653+00:00",
+   "metricas_em": "2026-12-05T21:50:02.124+00:00",
    "erro": null,
    "palavras": {}
   },
@@ -2028,7 +2028,7 @@
     "total_interactions": 46,
     "ig_reels_avg_watch_time": 9815
    },
-   "metricas_em": "2026-12-05T18:55:03.862+00:00",
+   "metricas_em": "2026-12-05T22:00:03.885+00:00",
    "erro": null,
    "palavras": {}
   },
@@ -2060,7 +2060,7 @@
     "total_interactions": 2,
     "ig_reels_avg_watch_time": 3534
    },
-   "metricas_em": "2026-12-05T20:35:05.232+00:00",
+   "metricas_em": "2026-12-05T23:40:03.408+00:00",
    "erro": null,
    "palavras": {}
   },
@@ -2109,7 +2109,7 @@
     "total_interactions": 5,
     "ig_reels_avg_watch_time": 3697
    },
-   "metricas_em": "2026-12-05T20:45:03.512+00:00",
+   "metricas_em": "2026-12-05T23:50:02.092+00:00",
    "erro": null,
    "palavras": {}
   },
@@ -2158,7 +2158,7 @@
     "total_interactions": 2,
     "ig_reels_avg_watch_time": 4458
    },
-   "metricas_em": "2026-12-05T20:10:01.912+00:00",
+   "metricas_em": "2026-12-05T23:10:04.09+00:00",
    "erro": null,
    "palavras": {}
   },
@@ -2207,7 +2207,7 @@
     "total_interactions": 3,
     "ig_reels_avg_watch_time": 8100
    },
-   "metricas_em": "2026-12-05T20:35:03.501+00:00",
+   "metricas_em": "2026-12-05T23:40:01.808+00:00",
    "erro": null,
    "palavras": {}
   },
@@ -2256,7 +2256,7 @@
     "total_interactions": 1,
     "ig_reels_avg_watch_time": 4642
    },
-   "metricas_em": "2026-12-05T19:45:05.078+00:00",
+   "metricas_em": "2026-12-05T22:50:03.61+00:00",
    "erro": null,
    "palavras": {}
   },
@@ -2368,7 +2368,7 @@
     "total_interactions": 16,
     "ig_reels_avg_watch_time": 10033
    },
-   "metricas_em": "2026-12-05T20:35:05.537+00:00",
+   "metricas_em": "2026-12-05T23:40:03.672+00:00",
    "erro": null,
    "palavras": {}
   },
@@ -2395,7 +2395,7 @@
     "total_interactions": 16,
     "ig_reels_avg_watch_time": 21306
    },
-   "metricas_em": "2026-12-05T21:00:02.824+00:00",
+   "metricas_em": "2026-12-06T00:00:03.391+00:00",
    "erro": null,
    "palavras": {}
   },
@@ -2422,7 +2422,7 @@
     "total_interactions": 23,
     "ig_reels_avg_watch_time": 9252
    },
-   "metricas_em": "2026-12-05T20:45:03.815+00:00",
+   "metricas_em": "2026-12-05T23:50:02.352+00:00",
    "erro": null,
    "palavras": {}
   },
@@ -2441,15 +2441,15 @@
    "permalink": "https://www.instagram.com/reel/DgdJehlJaRE/",
    "metricas": {
     "likes": 9,
-    "reach": 92,
+    "reach": 99,
     "saved": 1,
-    "views": 151,
+    "views": 160,
     "shares": 3,
     "comments": 0,
     "total_interactions": 14,
-    "ig_reels_avg_watch_time": 8114
+    "ig_reels_avg_watch_time": 8649
    },
-   "metricas_em": "2026-12-05T19:45:04.511+00:00",
+   "metricas_em": "2026-12-05T22:50:02.968+00:00",
    "erro": null,
    "palavras": {}
   },
@@ -2468,15 +2468,15 @@
    "permalink": "https://www.instagram.com/reel/Dgdyt-thiLl/",
    "metricas": {
     "likes": 14,
-    "reach": 185,
+    "reach": 186,
     "saved": 0,
-    "views": 228,
+    "views": 229,
     "shares": 0,
     "comments": 1,
     "total_interactions": 19,
-    "ig_reels_avg_watch_time": 7005
+    "ig_reels_avg_watch_time": 7000
    },
-   "metricas_em": "2026-12-05T19:45:04.192+00:00",
+   "metricas_em": "2026-12-05T22:50:02.687+00:00",
    "erro": null,
    "palavras": {}
   },
@@ -2503,7 +2503,7 @@
     "total_interactions": 9,
     "ig_reels_avg_watch_time": 6599
    },
-   "metricas_em": "2026-12-05T19:30:02.014+00:00",
+   "metricas_em": "2026-12-05T22:30:02.56+00:00",
    "erro": null,
    "palavras": {}
   },
@@ -2530,7 +2530,34 @@
     "total_interactions": 5,
     "ig_reels_avg_watch_time": 6321
    },
-   "metricas_em": "2026-12-05T18:55:05.411+00:00",
+   "metricas_em": "2026-12-05T22:00:06.111+00:00",
+   "erro": null,
+   "palavras": {}
+  },
+  {
+   "id": "2026-12-05-reels-real-chama-100-numeros",
+   "tipo": "reels",
+   "abordagem": "Reels (vídeo real do Peterson): Chama da Sorte: 100 números e você nem sabe",
+   "palavra": null,
+   "meta": {
+    "lote": "videos-reais-1",
+    "layout": "reels"
+   },
+   "agendado_para": "2026-12-05T21:30:00+00:00",
+   "publicado_em": "2026-12-05T21:30:37.652+00:00",
+   "status": "publicado",
+   "permalink": "https://www.instagram.com/reel/DglP5UcMl7I/",
+   "metricas": {
+    "likes": 4,
+    "reach": 24,
+    "saved": 0,
+    "views": 55,
+    "shares": 0,
+    "comments": 0,
+    "total_interactions": 4,
+    "ig_reels_avg_watch_time": 10434
+   },
+   "metricas_em": "2026-12-06T00:35:02.988+00:00",
    "erro": null,
    "palavras": {}
   }
