@@ -1,7 +1,7 @@
 {
  "conta": "appdonagas",
- "gerado_em": "2026-12-05T18:25:13.243Z",
- "ultima_coleta": "2026-12-05T17:00:02.364Z",
+ "gerado_em": "2026-12-06T00:33:59.834Z",
+ "ultima_coleta": "2026-12-05T23:00:09.220Z",
  "seguidores_hist": [
   {
    "d": "2026-11-10",
@@ -521,7 +521,7 @@
     "total_interactions": 6,
     "ig_reels_avg_watch_time": 3940
    },
-   "metricas_em": "2026-12-04T13:00:12.978+00:00"
+   "metricas_em": "2026-12-05T23:00:17.994+00:00"
   },
   {
    "id": "2026-11-10-feed-passo-enderecos",
@@ -551,7 +551,7 @@
     "comments": 0,
     "total_interactions": 3
    },
-   "metricas_em": "2026-12-04T13:00:13.58+00:00"
+   "metricas_em": "2026-12-05T23:00:18.965+00:00"
   },
   {
    "id": "2026-11-11-story-0830-v2",
@@ -587,7 +587,7 @@
     "comments": 1,
     "total_interactions": 4
    },
-   "metricas_em": "2026-12-04T09:45:17.358+00:00"
+   "metricas_em": "2026-12-05T23:00:17.252+00:00"
   },
   {
    "id": "2026-11-12-reels-visita-chegando",
@@ -607,7 +607,7 @@
     "total_interactions": 7,
     "ig_reels_avg_watch_time": 3708
    },
-   "metricas_em": "2026-12-04T09:45:15.091+00:00"
+   "metricas_em": "2026-12-05T20:00:13.303+00:00"
   },
   {
    "id": "2026-11-12-story-0830-v2",
@@ -643,7 +643,7 @@
     "comments": 0,
     "total_interactions": 1
    },
-   "metricas_em": "2026-12-04T06:30:16.887+00:00"
+   "metricas_em": "2026-12-05T20:00:11.572+00:00"
   },
   {
    "id": "2026-11-13-reels-7-habitos",
@@ -923,7 +923,7 @@
     "comments": 0,
     "total_interactions": 1
    },
-   "metricas_em": "2026-12-04T09:45:15.859+00:00"
+   "metricas_em": "2026-12-05T20:00:13.977+00:00"
   },
   {
    "id": "2026-11-18-reels-casa-da-mae",
@@ -1055,7 +1055,7 @@
     "total_interactions": 3,
     "ig_reels_avg_watch_time": 2885
    },
-   "metricas_em": "2026-12-04T09:45:17.982+00:00"
+   "metricas_em": "2026-12-05T23:00:17.629+00:00"
   },
   {
    "id": "2026-11-23-story-0830-v2",
@@ -1220,7 +1220,7 @@
     "comments": 0,
     "total_interactions": 1
    },
-   "metricas_em": "2026-12-04T06:30:17.793+00:00"
+   "metricas_em": "2026-12-05T20:00:12.468+00:00"
   },
   {
    "id": "2026-11-22-reels-gas-sem-balancar",
@@ -1240,7 +1240,7 @@
     "total_interactions": 1,
     "ig_reels_avg_watch_time": 5328
    },
-   "metricas_em": "2026-12-04T06:30:17.347+00:00"
+   "metricas_em": "2026-12-05T20:00:12.056+00:00"
   },
   {
    "id": "2026-11-23-reels-mae-no-domingo",
@@ -1596,15 +1596,15 @@
    "permalink": "https://www.instagram.com/reel/Dgdk9SgpoqN/",
    "metricas": {
     "likes": 3,
-    "reach": 22,
+    "reach": 23,
     "saved": 0,
-    "views": 30,
+    "views": 33,
     "shares": 0,
     "comments": 0,
     "total_interactions": 3,
-    "ig_reels_avg_watch_time": 5347
+    "ig_reels_avg_watch_time": 5110
    },
-   "metricas_em": "2026-12-04T09:45:16.235+00:00"
+   "metricas_em": "2026-12-05T23:00:16.795+00:00"
   },
   {
    "id": "2026-12-03-reels-real-comenta-roleta",
