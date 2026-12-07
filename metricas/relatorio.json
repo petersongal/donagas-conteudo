@@ -1,7 +1,7 @@
 {
  "conta": "appdonagas",
- "gerado_em": "2026-12-07T00:38:53.812Z",
- "ultima_coleta": "2026-12-07T00:30:07.956Z",
+ "gerado_em": "2026-12-07T08:57:50.838Z",
+ "ultima_coleta": "2026-12-07T06:45:02.418Z",
  "seguidores_hist": [
   {
    "d": "2026-11-10",
@@ -140,7 +140,7 @@
   },
   {
    "d": "2026-12-07",
-   "seguidores": 998,
+   "seguidores": 999,
    "posts": 90
   }
  ],
@@ -407,7 +407,7 @@
     "comments": 0,
     "total_interactions": 3
    },
-   "metricas_em": "2026-12-05T13:45:14.912+00:00"
+   "metricas_em": "2026-12-07T03:45:10.56+00:00"
   },
   {
    "id": "2026-11-09-feed-economia",
@@ -445,7 +445,7 @@
     "comments": 0,
     "total_interactions": 3
    },
-   "metricas_em": "2026-12-05T17:00:11.357+00:00"
+   "metricas_em": "2026-12-07T03:45:11.902+00:00"
   },
   {
    "id": "2026-11-10-story-0830",
@@ -481,7 +481,7 @@
     "comments": 0,
     "total_interactions": 3
    },
-   "metricas_em": "2026-12-05T13:45:15.853+00:00"
+   "metricas_em": "2026-12-07T03:45:11.497+00:00"
   },
   {
    "id": "2026-11-10-feed-quanto-dura",
@@ -500,7 +500,7 @@
     "comments": 0,
     "total_interactions": 3
    },
-   "metricas_em": "2026-12-05T13:45:15.336+00:00"
+   "metricas_em": "2026-12-07T03:45:10.99+00:00"
   },
   {
    "id": "2026-11-12-reels-botijao-deitado",
@@ -534,17 +534,6 @@
    "metricas_em": "2026-12-05T23:00:17.994+00:00"
   },
   {
-   "id": "2026-11-10-feed-passo-enderecos",
-   "tipo": "carrossel",
-   "abordagem": "Passo a passo: salve seus endereços",
-   "agendado_para": "2026-11-10T22:30:00+00:00",
-   "publicado_em": "2026-11-10T22:45:37.176+00:00",
-   "status": "publicado",
-   "permalink": "https://www.instagram.com/p/DflApHQE1nM/",
-   "metricas": null,
-   "metricas_em": null
-  },
-  {
    "id": "2026-11-10-feed-tipos-quando-o-gas-acaba",
    "tipo": "carrossel",
    "abordagem": "Humor: tipos de pessoa quando o gás acaba",
@@ -562,6 +551,17 @@
     "total_interactions": 3
    },
    "metricas_em": "2026-12-05T23:00:18.965+00:00"
+  },
+  {
+   "id": "2026-11-10-feed-passo-enderecos",
+   "tipo": "carrossel",
+   "abordagem": "Passo a passo: salve seus endereços",
+   "agendado_para": "2026-11-10T22:30:00+00:00",
+   "publicado_em": "2026-11-10T22:45:37.176+00:00",
+   "status": "publicado",
+   "permalink": "https://www.instagram.com/p/DflApHQE1nM/",
+   "metricas": null,
+   "metricas_em": null
   },
   {
    "id": "2026-11-11-story-0830-v2",
@@ -646,14 +646,14 @@
    "permalink": "https://www.instagram.com/p/DfpRnjEE7Tx/",
    "metricas": {
     "likes": 1,
-    "reach": 11,
+    "reach": 12,
     "saved": 0,
-    "views": 19,
+    "views": 20,
     "shares": 0,
     "comments": 0,
     "total_interactions": 1
    },
-   "metricas_em": "2026-12-05T20:00:11.572+00:00"
+   "metricas_em": "2026-12-07T06:45:13.483+00:00"
   },
   {
    "id": "2026-11-13-reels-7-habitos",
@@ -673,7 +673,7 @@
     "total_interactions": 2,
     "ig_reels_avg_watch_time": 3305
    },
-   "metricas_em": "2026-12-05T17:00:12.254+00:00"
+   "metricas_em": "2026-12-07T06:45:12.284+00:00"
   },
   {
    "id": "2026-11-13-story-0830-v2",
@@ -989,7 +989,7 @@
     "comments": 0,
     "total_interactions": 2
    },
-   "metricas_em": "2026-12-05T17:00:11.814+00:00"
+   "metricas_em": "2026-12-07T03:45:12.334+00:00"
   },
   {
    "id": "2026-11-19-reels-3-jantas",
@@ -1242,15 +1242,15 @@
    "permalink": "https://www.instagram.com/reel/DgGPgdaR50I/",
    "metricas": {
     "likes": 1,
-    "reach": 14,
+    "reach": 15,
     "saved": 0,
-    "views": 17,
+    "views": 18,
     "shares": 0,
     "comments": 0,
     "total_interactions": 1,
-    "ig_reels_avg_watch_time": 5328
+    "ig_reels_avg_watch_time": 5049
    },
-   "metricas_em": "2026-12-05T20:00:12.056+00:00"
+   "metricas_em": "2026-12-07T06:45:13.871+00:00"
   },
   {
    "id": "2026-11-23-reels-mae-no-domingo",
@@ -1430,14 +1430,14 @@
    "permalink": "https://www.instagram.com/p/DgNUykaE9a7/",
    "metricas": {
     "likes": 0,
-    "reach": 6,
+    "reach": 7,
     "saved": 0,
-    "views": 11,
+    "views": 12,
     "shares": 0,
     "comments": 0,
     "total_interactions": 0
    },
-   "metricas_em": "2026-12-05T17:00:12.657+00:00"
+   "metricas_em": "2026-12-07T06:45:12.68+00:00"
   },
   {
    "id": "2026-11-26-reels-botijao-na-lista-da-ceia",
@@ -1526,15 +1526,15 @@
    "permalink": "https://www.instagram.com/reel/DgV2kloMW75/",
    "metricas": {
     "likes": 7,
-    "reach": 34,
+    "reach": 35,
     "saved": 0,
-    "views": 54,
+    "views": 55,
     "shares": 0,
     "comments": 0,
     "total_interactions": 7,
-    "ig_reels_avg_watch_time": 7780
+    "ig_reels_avg_watch_time": 7633
    },
-   "metricas_em": "2026-12-05T17:00:13.112+00:00"
+   "metricas_em": "2026-12-07T06:45:13.07+00:00"
   },
   {
    "id": "2026-11-30-reels-pink-friday-nao-compre-gas-hoje",
