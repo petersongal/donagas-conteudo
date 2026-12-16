@@ -1,7 +1,7 @@
 {
  "conta": "famagas_",
- "gerado_em": "2026-12-16T21:23:51.504Z",
- "ultima_coleta": "2026-12-16T21:10:02.629+00:00",
+ "gerado_em": "2026-12-16T21:49:12.232Z",
+ "ultima_coleta": "2026-12-16T21:40:02.52+00:00",
  "seguidores_hist": [
   {
    "d": "2026-11-11",
@@ -1204,7 +1204,7 @@
     "comments": 0,
     "total_interactions": 1
    },
-   "metricas_em": "2026-12-16T18:35:05.425+00:00",
+   "metricas_em": "2026-12-16T21:40:02.072+00:00",
    "erro": null,
    "palavras": {}
   },
@@ -1382,7 +1382,7 @@
     "comments": 0,
     "total_interactions": 1
    },
-   "metricas_em": "2026-12-16T18:20:03.979+00:00",
+   "metricas_em": "2026-12-16T21:25:02.905+00:00",
    "erro": null,
    "palavras": {}
   },
@@ -1660,7 +1660,7 @@
     "total_interactions": 7,
     "ig_reels_avg_watch_time": 5293
    },
-   "metricas_em": "2026-12-16T18:35:06.887+00:00",
+   "metricas_em": "2026-12-16T21:40:02.52+00:00",
    "erro": null,
    "palavras": {}
   },
@@ -2606,13 +2606,13 @@
     "likes": 9,
     "reach": 59,
     "saved": 0,
-    "views": 109,
+    "views": 112,
     "shares": 0,
     "comments": 0,
     "total_interactions": 10,
     "ig_reels_avg_watch_time": 9388
    },
-   "metricas_em": "2026-12-16T18:20:03.448+00:00",
+   "metricas_em": "2026-12-16T21:25:02.604+00:00",
    "erro": null,
    "palavras": {}
   },
