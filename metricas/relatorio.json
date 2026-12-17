@@ -1,7 +1,7 @@
 {
  "conta": "appdonagas",
- "gerado_em": "2026-12-17T10:30:59.259Z",
- "ultima_coleta": "2026-12-17T09:45:01.964Z",
+ "gerado_em": "2026-12-17T18:03:14.151Z",
+ "ultima_coleta": "2026-12-17T16:00:09.800Z",
  "seguidores_hist": [
   {
    "d": "2026-11-10",
@@ -253,7 +253,7 @@
     "comments": 2,
     "total_interactions": 4
    },
-   "metricas_em": "2026-12-15T22:30:13.859+00:00"
+   "metricas_em": "2026-12-17T12:45:12.206+00:00"
   },
   {
    "id": "2026-11-06-feed-pague-na-entrega",
@@ -291,7 +291,7 @@
     "comments": 0,
     "total_interactions": 2
    },
-   "metricas_em": "2026-12-16T05:00:20.799+00:00"
+   "metricas_em": "2026-12-17T16:00:20.151+00:00"
   },
   {
    "id": "2026-11-07-story-0830",
@@ -476,7 +476,7 @@
     "comments": 0,
     "total_interactions": 1
    },
-   "metricas_em": "2026-12-15T22:30:14.293+00:00"
+   "metricas_em": "2026-12-17T12:45:12.643+00:00"
   },
   {
    "id": "2026-11-09-feed-passo-baixar",
@@ -759,7 +759,7 @@
     "comments": 0,
     "total_interactions": 1
    },
-   "metricas_em": "2026-12-16T01:45:12.738+00:00"
+   "metricas_em": "2026-12-17T16:00:17.97+00:00"
   },
   {
    "id": "2026-11-14-reels-crepioca",
@@ -835,7 +835,7 @@
     "total_interactions": 4,
     "ig_reels_avg_watch_time": 5023
    },
-   "metricas_em": "2026-12-15T22:30:14.779+00:00"
+   "metricas_em": "2026-12-17T12:45:13.188+00:00"
   },
   {
    "id": "2026-11-15-story-0830-v2",
@@ -1244,7 +1244,7 @@
     "total_interactions": 1,
     "ig_reels_avg_watch_time": 4943
    },
-   "metricas_em": "2026-12-16T01:45:13.201+00:00"
+   "metricas_em": "2026-12-17T16:00:18.517+00:00"
   },
   {
    "id": "2026-11-22-story-0830-v2",
@@ -1395,7 +1395,7 @@
     "total_interactions": 2,
     "ig_reels_avg_watch_time": 3743
    },
-   "metricas_em": "2026-12-16T05:00:20.305+00:00"
+   "metricas_em": "2026-12-17T16:00:19.547+00:00"
   },
   {
    "id": "2026-11-25-story-0830-v2",
@@ -1431,7 +1431,7 @@
     "comments": 0,
     "total_interactions": 2
    },
-   "metricas_em": "2026-12-16T01:45:12.238+00:00"
+   "metricas_em": "2026-12-17T12:45:14.463+00:00"
   },
   {
    "id": "2026-11-25-reels-cuscuz-na-cuscuzeira",
@@ -1624,7 +1624,7 @@
     "total_interactions": 6,
     "ig_reels_avg_watch_time": 36354
    },
-   "metricas_em": "2026-12-16T01:45:11.794+00:00"
+   "metricas_em": "2026-12-17T12:45:13.963+00:00"
   },
   {
    "id": "2026-12-01-reels-real-tres-tipos-de-pessoa",
@@ -1678,13 +1678,13 @@
     "likes": 5,
     "reach": 18,
     "saved": 0,
-    "views": 25,
+    "views": 26,
     "shares": 0,
     "comments": 0,
     "total_interactions": 5,
-    "ig_reels_avg_watch_time": 4215
+    "ig_reels_avg_watch_time": 4111
    },
-   "metricas_em": "2026-12-16T01:45:13.635+00:00"
+   "metricas_em": "2026-12-17T16:00:19.067+00:00"
   },
   {
    "id": "2026-12-04-reels-real-roleta-quanto-voce-ganharia",
