@@ -1,7 +1,7 @@
 {
  "conta": "appdonagas",
- "gerado_em": "2026-12-17T18:03:14.151Z",
- "ultima_coleta": "2026-12-17T16:00:09.800Z",
+ "gerado_em": "2026-12-17T22:28:33.802Z",
+ "ultima_coleta": "2026-12-17T19:15:05.257Z",
  "seguidores_hist": [
   {
    "d": "2026-11-10",
@@ -389,7 +389,7 @@
     "comments": 1,
     "total_interactions": 5
    },
-   "metricas_em": "2026-12-16T05:00:21.246+00:00"
+   "metricas_em": "2026-12-17T19:15:13.516+00:00"
   },
   {
    "id": "2026-11-08-feed-troca-ou-completo",
@@ -457,7 +457,7 @@
     "comments": 0,
     "total_interactions": 3
    },
-   "metricas_em": "2026-12-16T05:00:21.673+00:00"
+   "metricas_em": "2026-12-17T19:15:13.955+00:00"
   },
   {
    "id": "2026-11-09-feed-economia",
@@ -495,7 +495,7 @@
     "comments": 0,
     "total_interactions": 3
    },
-   "metricas_em": "2026-12-16T08:15:09.972+00:00"
+   "metricas_em": "2026-12-17T19:15:15.558+00:00"
   },
   {
    "id": "2026-11-10-story-0830",
@@ -531,7 +531,7 @@
     "comments": 0,
     "total_interactions": 3
    },
-   "metricas_em": "2026-12-16T08:15:09.624+00:00"
+   "metricas_em": "2026-12-17T19:15:15.153+00:00"
   },
   {
    "id": "2026-11-10-feed-quanto-dura",
@@ -550,7 +550,7 @@
     "comments": 0,
     "total_interactions": 3
    },
-   "metricas_em": "2026-12-16T05:00:22.19+00:00"
+   "metricas_em": "2026-12-17T19:15:14.394+00:00"
   },
   {
    "id": "2026-11-12-reels-botijao-deitado",
