@@ -1,7 +1,7 @@
 {
  "conta": "appdonagas",
- "gerado_em": "2026-12-19T19:17:10.344Z",
- "ultima_coleta": "2026-12-19T19:15:02.661Z",
+ "gerado_em": "2026-12-20T00:00:40.394Z",
+ "ultima_coleta": "2026-12-19T22:15:03.395Z",
  "seguidores_hist": [
   {
    "d": "2026-11-10",
@@ -594,6 +594,17 @@
    "metricas_em": "2026-12-19T19:15:12.143+00:00"
   },
   {
+   "id": "2026-11-10-feed-passo-enderecos",
+   "tipo": "carrossel",
+   "abordagem": "Passo a passo: salve seus endereços",
+   "agendado_para": "2026-11-10T22:30:00+00:00",
+   "publicado_em": "2026-11-10T22:45:37.176+00:00",
+   "status": "publicado",
+   "permalink": "https://www.instagram.com/p/DflApHQE1nM/",
+   "metricas": null,
+   "metricas_em": null
+  },
+  {
    "id": "2026-11-10-feed-tipos-quando-o-gas-acaba",
    "tipo": "carrossel",
    "abordagem": "Humor: tipos de pessoa quando o gás acaba",
@@ -611,17 +622,6 @@
     "total_interactions": 3
    },
    "metricas_em": "2026-12-19T19:15:12.567+00:00"
-  },
-  {
-   "id": "2026-11-10-feed-passo-enderecos",
-   "tipo": "carrossel",
-   "abordagem": "Passo a passo: salve seus endereços",
-   "agendado_para": "2026-11-10T22:30:00+00:00",
-   "publicado_em": "2026-11-10T22:45:37.176+00:00",
-   "status": "publicado",
-   "permalink": "https://www.instagram.com/p/DflApHQE1nM/",
-   "metricas": null,
-   "metricas_em": null
   },
   {
    "id": "2026-11-11-story-0830-v2",
@@ -937,7 +937,7 @@
     "comments": 2,
     "total_interactions": 5
    },
-   "metricas_em": "2026-12-18T11:15:13.16+00:00"
+   "metricas_em": "2026-12-19T22:15:14.41+00:00"
   },
   {
    "id": "2026-11-17-reels-so-quem-ficou-sem-gas",
@@ -1461,7 +1461,7 @@
     "total_interactions": 2,
     "ig_reels_avg_watch_time": 5474
    },
-   "metricas_em": "2026-12-18T08:00:20.125+00:00"
+   "metricas_em": "2026-12-19T22:15:12.786+00:00"
   },
   {
    "id": "2026-11-26-story-0830-v2",
@@ -1517,7 +1517,7 @@
     "total_interactions": 1,
     "ig_reels_avg_watch_time": 3615
    },
-   "metricas_em": "2026-12-18T08:00:20.907+00:00"
+   "metricas_em": "2026-12-19T22:15:13.703+00:00"
   },
   {
    "id": "2026-11-27-story-0830-v2",
@@ -1554,7 +1554,7 @@
     "total_interactions": 26,
     "ig_reels_avg_watch_time": 10072
    },
-   "metricas_em": "2026-12-18T11:15:13.574+00:00"
+   "metricas_em": "2026-12-19T22:15:14.881+00:00"
   },
   {
    "id": "2026-11-28-reels-pink-friday-air-fryer",
@@ -1574,7 +1574,7 @@
     "total_interactions": 22,
     "ig_reels_avg_watch_time": 8506
    },
-   "metricas_em": "2026-12-18T08:00:20.515+00:00"
+   "metricas_em": "2026-12-19T22:15:13.229+00:00"
   },
   {
    "id": "2026-11-29-reels-pink-friday-quinze-reais-seus",
