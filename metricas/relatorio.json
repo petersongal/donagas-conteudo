@@ -1,7 +1,7 @@
 {
  "conta": "appdonagas",
- "gerado_em": "2026-12-20T05:38:31.175Z",
- "ultima_coleta": "2026-12-20T04:45:02.128Z",
+ "gerado_em": "2026-12-20T12:51:19.988Z",
+ "ultima_coleta": "2026-12-20T10:45:03.291Z",
  "seguidores_hist": [
   {
    "d": "2026-11-10",
@@ -227,7 +227,7 @@
     "comments": 5,
     "total_interactions": 12
    },
-   "metricas_em": "2026-12-18T17:45:10.922+00:00"
+   "metricas_em": "2026-12-20T07:45:09.577+00:00"
   },
   {
    "id": "2026-11-05-story-1900",
@@ -287,7 +287,7 @@
     "comments": 2,
     "total_interactions": 4
    },
-   "metricas_em": "2026-12-19T00:15:08.769+00:00"
+   "metricas_em": "2026-12-20T10:45:12.47+00:00"
   },
   {
    "id": "2026-11-06-feed-receita-feijao",
@@ -355,7 +355,7 @@
     "comments": 2,
     "total_interactions": 3
    },
-   "metricas_em": "2026-12-18T17:45:11.947+00:00"
+   "metricas_em": "2026-12-20T07:45:10.391+00:00"
   },
   {
    "id": "2026-11-07-feed-receita-ovos",
@@ -599,17 +599,6 @@
    "metricas_em": "2026-12-19T19:15:12.143+00:00"
   },
   {
-   "id": "2026-11-10-feed-passo-enderecos",
-   "tipo": "carrossel",
-   "abordagem": "Passo a passo: salve seus endereços",
-   "agendado_para": "2026-11-10T22:30:00+00:00",
-   "publicado_em": "2026-11-10T22:45:37.176+00:00",
-   "status": "publicado",
-   "permalink": "https://www.instagram.com/p/DflApHQE1nM/",
-   "metricas": null,
-   "metricas_em": null
-  },
-  {
    "id": "2026-11-10-feed-tipos-quando-o-gas-acaba",
    "tipo": "carrossel",
    "abordagem": "Humor: tipos de pessoa quando o gás acaba",
@@ -627,6 +616,17 @@
     "total_interactions": 3
    },
    "metricas_em": "2026-12-19T19:15:12.567+00:00"
+  },
+  {
+   "id": "2026-11-10-feed-passo-enderecos",
+   "tipo": "carrossel",
+   "abordagem": "Passo a passo: salve seus endereços",
+   "agendado_para": "2026-11-10T22:30:00+00:00",
+   "publicado_em": "2026-11-10T22:45:37.176+00:00",
+   "status": "publicado",
+   "permalink": "https://www.instagram.com/p/DflApHQE1nM/",
+   "metricas": null,
+   "metricas_em": null
   },
   {
    "id": "2026-11-11-story-0830-v2",
@@ -830,7 +830,7 @@
     "comments": 0,
     "total_interactions": 1
    },
-   "metricas_em": "2026-12-18T17:45:11.475+00:00"
+   "metricas_em": "2026-12-20T07:45:09.982+00:00"
   },
   {
    "id": "2026-11-15-reels-pressao-x-comum",
@@ -906,7 +906,7 @@
     "total_interactions": 3,
     "ig_reels_avg_watch_time": 5249
    },
-   "metricas_em": "2026-12-18T21:00:20.405+00:00"
+   "metricas_em": "2026-12-20T10:45:11.672+00:00"
   },
   {
    "id": "2026-11-16-story-0830-v2",
@@ -1018,7 +1018,7 @@
     "total_interactions": 2,
     "ig_reels_avg_watch_time": 34840
    },
-   "metricas_em": "2026-12-19T00:15:08.36+00:00"
+   "metricas_em": "2026-12-20T10:45:12.086+00:00"
   },
   {
    "id": "2026-11-18-story-0830-v2",
@@ -1167,7 +1167,7 @@
     "total_interactions": 3,
     "ig_reels_avg_watch_time": 13487
    },
-   "metricas_em": "2026-12-18T21:00:19.869+00:00"
+   "metricas_em": "2026-12-20T10:45:11.182+00:00"
   },
   {
    "id": "2026-11-20-story-0830-v2",
@@ -1203,7 +1203,7 @@
     "comments": 0,
     "total_interactions": 1
    },
-   "metricas_em": "2026-12-18T21:00:18.469+00:00"
+   "metricas_em": "2026-12-20T07:45:10.832+00:00"
   },
   {
    "id": "2026-11-20-feed-5-marmitas-1-domingo",
@@ -1222,7 +1222,7 @@
     "comments": 0,
     "total_interactions": 0
    },
-   "metricas_em": "2026-12-18T21:00:19.398+00:00"
+   "metricas_em": "2026-12-20T10:45:10.784+00:00"
   },
   {
    "id": "2026-11-21-story-0830-v2",
@@ -1619,7 +1619,7 @@
     "total_interactions": 6,
     "ig_reels_avg_watch_time": 8036
    },
-   "metricas_em": "2026-12-18T21:00:18.943+00:00"
+   "metricas_em": "2026-12-20T07:45:11.389+00:00"
   },
   {
    "id": "2026-11-30-reels-pink-friday-ninguem-lembrou",
