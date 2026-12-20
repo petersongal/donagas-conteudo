@@ -1,7 +1,7 @@
 {
  "conta": "appdonagas",
- "gerado_em": "2026-12-20T00:00:40.394Z",
- "ultima_coleta": "2026-12-19T22:15:03.395Z",
+ "gerado_em": "2026-12-20T05:38:31.175Z",
+ "ultima_coleta": "2026-12-20T04:45:02.128Z",
  "seguidores_hist": [
   {
    "d": "2026-11-10",
@@ -202,6 +202,11 @@
    "d": "2026-12-19",
    "seguidores": 1010,
    "posts": 90
+  },
+  {
+   "d": "2026-12-20",
+   "seguidores": 1010,
+   "posts": 90
   }
  ],
  "posts": [
@@ -331,7 +336,7 @@
     "comments": 0,
     "total_interactions": 3
    },
-   "metricas_em": "2026-12-18T11:15:14.719+00:00"
+   "metricas_em": "2026-12-20T01:30:17.832+00:00"
   },
   {
    "id": "2026-11-07-feed-compare-precos",
@@ -369,7 +374,7 @@
     "comments": 0,
     "total_interactions": 3
    },
-   "metricas_em": "2026-12-18T14:30:15.544+00:00"
+   "metricas_em": "2026-12-20T01:30:18.892+00:00"
   },
   {
    "id": "2026-11-08-story-0830",
@@ -437,7 +442,7 @@
     "comments": 1,
     "total_interactions": 4
    },
-   "metricas_em": "2026-12-18T14:30:16.652+00:00"
+   "metricas_em": "2026-12-20T04:45:10.876+00:00"
   },
   {
    "id": "2026-11-09-story-0830",
@@ -789,7 +794,7 @@
     "total_interactions": 6,
     "ig_reels_avg_watch_time": 4077
    },
-   "metricas_em": "2026-12-18T17:45:10.463+00:00"
+   "metricas_em": "2026-12-20T04:45:12.507+00:00"
   },
   {
    "id": "2026-11-14-story-0830-v2",
@@ -957,7 +962,7 @@
     "total_interactions": 3,
     "ig_reels_avg_watch_time": 2448
    },
-   "metricas_em": "2026-12-18T17:45:09.863+00:00"
+   "metricas_em": "2026-12-20T04:45:11.835+00:00"
   },
   {
    "id": "2026-11-17-story-0830-v2",
@@ -1069,7 +1074,7 @@
     "total_interactions": 4,
     "ig_reels_avg_watch_time": 4702
    },
-   "metricas_em": "2026-12-18T11:15:14.338+00:00"
+   "metricas_em": "2026-12-20T01:30:16.785+00:00"
   },
   {
    "id": "2026-11-19-story-0830-v2",
@@ -1105,7 +1110,7 @@
     "comments": 0,
     "total_interactions": 0
    },
-   "metricas_em": "2026-12-18T14:30:17.039+00:00"
+   "metricas_em": "2026-12-20T04:45:11.366+00:00"
   },
   {
    "id": "2026-11-19-reels-pipoca",
@@ -1385,7 +1390,7 @@
     "comments": 0,
     "total_interactions": 1
    },
-   "metricas_em": "2026-12-18T11:15:13.992+00:00"
+   "metricas_em": "2026-12-20T01:30:16.302+00:00"
   },
   {
    "id": "2026-11-24-reels-anote-a-data",
@@ -1654,7 +1659,7 @@
     "total_interactions": 8,
     "ig_reels_avg_watch_time": 7376
    },
-   "metricas_em": "2026-12-18T14:30:15.154+00:00"
+   "metricas_em": "2026-12-20T01:30:18.38+00:00"
   },
   {
    "id": "2026-12-02-reels-real-roleta-quanto-ela-da",
@@ -1706,15 +1711,15 @@
    "permalink": "https://www.instagram.com/reel/Dgiuj07xNox/",
    "metricas": {
     "likes": 2,
-    "reach": 24,
+    "reach": 25,
     "saved": 0,
-    "views": 42,
+    "views": 43,
     "shares": 0,
     "comments": 0,
     "total_interactions": 2,
-    "ig_reels_avg_watch_time": 10939
+    "ig_reels_avg_watch_time": 10874
    },
-   "metricas_em": "2026-12-18T14:30:15.985+00:00"
+   "metricas_em": "2026-12-20T04:45:10.446+00:00"
   }
  ]
 }
