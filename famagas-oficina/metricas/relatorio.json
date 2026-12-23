@@ -1,7 +1,7 @@
 {
  "conta": "famagas_",
- "gerado_em": "2026-12-23T19:18:33.176Z",
- "ultima_coleta": "2026-12-23T19:15:05.301+00:00",
+ "gerado_em": "2026-12-23T19:38:19.775Z",
+ "ultima_coleta": "2026-12-23T19:35:03.899+00:00",
  "seguidores_hist": [
   {
    "d": "2026-11-11",
@@ -1695,7 +1695,7 @@
     "total_interactions": 7,
     "ig_reels_avg_watch_time": 5246
    },
-   "metricas_em": "2026-12-23T16:20:03.258+00:00",
+   "metricas_em": "2026-12-23T19:25:03.322+00:00",
    "erro": null,
    "palavras": {}
   },
@@ -2074,7 +2074,7 @@
     "total_interactions": 6,
     "ig_reels_avg_watch_time": 5908
    },
-   "metricas_em": "2026-12-23T16:30:02.704+00:00",
+   "metricas_em": "2026-12-23T19:35:03.899+00:00",
    "erro": null,
    "palavras": {}
   },
@@ -2693,15 +2693,15 @@
    "permalink": "https://www.instagram.com/reel/DgvLDBmAp0G/",
    "metricas": {
     "likes": 3,
-    "reach": 65,
+    "reach": 66,
     "saved": 1,
-    "views": 97,
+    "views": 98,
     "shares": 1,
     "comments": 0,
     "total_interactions": 5,
-    "ig_reels_avg_watch_time": 7263
+    "ig_reels_avg_watch_time": 7182
    },
-   "metricas_em": "2026-12-23T16:20:03.716+00:00",
+   "metricas_em": "2026-12-23T19:25:03.654+00:00",
    "erro": null,
    "palavras": {}
   },
