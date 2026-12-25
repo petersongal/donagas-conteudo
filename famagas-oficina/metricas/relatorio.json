@@ -1,7 +1,7 @@
 {
  "conta": "famagas_",
- "gerado_em": "2026-12-25T19:00:32.669Z",
- "ultima_coleta": "2026-12-25T18:45:03.608+00:00",
+ "gerado_em": "2026-12-25T19:21:58.500Z",
+ "ultima_coleta": "2026-12-25T19:20:02.751+00:00",
  "seguidores_hist": [
   {
    "d": "2026-11-11",
@@ -885,7 +885,7 @@
     "comments": 0,
     "total_interactions": 1
    },
-   "metricas_em": "2026-12-25T16:15:02.64+00:00",
+   "metricas_em": "2026-12-25T19:15:04.111+00:00",
    "erro": null,
    "palavras": {}
   },
@@ -1031,7 +1031,7 @@
     "comments": 0,
     "total_interactions": 2
    },
-   "metricas_em": "2026-12-25T16:15:02.962+00:00",
+   "metricas_em": "2026-12-25T19:20:02.384+00:00",
    "erro": null,
    "palavras": {}
   },
@@ -1101,7 +1101,7 @@
     "comments": 0,
     "total_interactions": 3
    },
-   "metricas_em": "2026-12-25T16:15:03.381+00:00",
+   "metricas_em": "2026-12-25T19:20:02.751+00:00",
    "erro": null,
    "palavras": {}
   },
@@ -1211,7 +1211,7 @@
     "comments": 0,
     "total_interactions": 2
    },
-   "metricas_em": "2026-12-25T16:05:04.055+00:00",
+   "metricas_em": "2026-12-25T19:10:03.306+00:00",
    "erro": null,
    "palavras": {}
   },
@@ -1512,7 +1512,7 @@
     "total_interactions": 4,
     "ig_reels_avg_watch_time": 4824
    },
-   "metricas_em": "2026-12-25T16:05:03.285+00:00",
+   "metricas_em": "2026-12-25T19:10:02.792+00:00",
    "erro": null,
    "palavras": {}
   },
@@ -2258,7 +2258,7 @@
     "total_interactions": 2,
     "ig_reels_avg_watch_time": 4555
    },
-   "metricas_em": "2026-12-25T16:05:03.64+00:00",
+   "metricas_em": "2026-12-25T19:10:03.065+00:00",
    "erro": null,
    "palavras": {}
   },
@@ -2684,7 +2684,7 @@
     "total_interactions": 7,
     "ig_reels_avg_watch_time": 7448
    },
-   "metricas_em": "2026-12-25T16:05:02.985+00:00",
+   "metricas_em": "2026-12-25T19:10:02.518+00:00",
    "erro": null,
    "palavras": {}
   },
@@ -2819,7 +2819,7 @@
     "total_interactions": 12,
     "ig_reels_avg_watch_time": 12304
    },
-   "metricas_em": "2026-12-25T16:05:02.597+00:00",
+   "metricas_em": "2026-12-25T19:05:02.947+00:00",
    "erro": null,
    "palavras": {}
   }
