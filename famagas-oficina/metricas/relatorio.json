@@ -1,7 +1,7 @@
 {
  "conta": "famagas_",
- "gerado_em": "2026-12-26T17:51:06.932Z",
- "ultima_coleta": "2026-12-26T17:50:02.923+00:00",
+ "gerado_em": "2026-12-26T18:10:41.442Z",
+ "ultima_coleta": "2026-12-26T18:00:03.377+00:00",
  "seguidores_hist": [
   {
    "d": "2026-11-11",
@@ -1254,7 +1254,7 @@
     "comments": 0,
     "total_interactions": 1
    },
-   "metricas_em": "2026-12-26T14:55:02.69+00:00",
+   "metricas_em": "2026-12-26T18:00:02.748+00:00",
    "erro": null,
    "palavras": {}
   },
@@ -1432,7 +1432,7 @@
     "comments": 0,
     "total_interactions": 1
    },
-   "metricas_em": "2026-12-26T14:50:02.413+00:00",
+   "metricas_em": "2026-12-26T17:55:02.525+00:00",
    "erro": null,
    "palavras": {}
   },
@@ -1710,7 +1710,7 @@
     "total_interactions": 7,
     "ig_reels_avg_watch_time": 5246
    },
-   "metricas_em": "2026-12-26T14:55:03.148+00:00",
+   "metricas_em": "2026-12-26T18:00:03.377+00:00",
    "erro": null,
    "palavras": {}
   },
@@ -2662,7 +2662,7 @@
     "total_interactions": 10,
     "ig_reels_avg_watch_time": 8636
    },
-   "metricas_em": "2026-12-26T14:50:02.028+00:00",
+   "metricas_em": "2026-12-26T17:55:02.183+00:00",
    "erro": null,
    "palavras": {}
   },
