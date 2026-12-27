@@ -1,7 +1,7 @@
 {
  "conta": "appdonagas",
- "gerado_em": "2026-12-27T06:32:12.631Z",
- "ultima_coleta": "2026-12-27T03:45:03.859Z",
+ "gerado_em": "2026-12-27T13:57:41.572Z",
+ "ultima_coleta": "2026-12-27T13:30:10.308Z",
  "seguidores_hist": [
   {
    "d": "2026-11-10",
@@ -240,7 +240,7 @@
   },
   {
    "d": "2026-12-27",
-   "seguidores": 1018,
+   "seguidores": 1019,
    "posts": 90
   }
  ],
@@ -634,17 +634,6 @@
    "metricas_em": "2026-12-25T17:00:25.327+00:00"
   },
   {
-   "id": "2026-11-10-feed-passo-enderecos",
-   "tipo": "carrossel",
-   "abordagem": "Passo a passo: salve seus endereços",
-   "agendado_para": "2026-11-10T22:30:00+00:00",
-   "publicado_em": "2026-11-10T22:45:37.176+00:00",
-   "status": "publicado",
-   "permalink": "https://www.instagram.com/p/DflApHQE1nM/",
-   "metricas": null,
-   "metricas_em": null
-  },
-  {
    "id": "2026-11-10-feed-tipos-quando-o-gas-acaba",
    "tipo": "carrossel",
    "abordagem": "Humor: tipos de pessoa quando o gás acaba",
@@ -662,6 +651,17 @@
     "total_interactions": 3
    },
    "metricas_em": "2026-12-25T17:00:25.87+00:00"
+  },
+  {
+   "id": "2026-11-10-feed-passo-enderecos",
+   "tipo": "carrossel",
+   "abordagem": "Passo a passo: salve seus endereços",
+   "agendado_para": "2026-11-10T22:30:00+00:00",
+   "publicado_em": "2026-11-10T22:45:37.176+00:00",
+   "status": "publicado",
+   "permalink": "https://www.instagram.com/p/DflApHQE1nM/",
+   "metricas": null,
+   "metricas_em": null
   },
   {
    "id": "2026-11-11-story-0830-v2",
@@ -753,7 +753,7 @@
     "comments": 0,
     "total_interactions": 1
    },
-   "metricas_em": "2026-12-26T21:15:12.439+00:00"
+   "metricas_em": "2026-12-27T07:00:16.481+00:00"
   },
   {
    "id": "2026-11-13-reels-7-habitos",
@@ -773,7 +773,7 @@
     "total_interactions": 2,
     "ig_reels_avg_watch_time": 3305
    },
-   "metricas_em": "2026-12-26T21:15:10.753+00:00"
+   "metricas_em": "2026-12-27T07:00:14.48+00:00"
   },
   {
    "id": "2026-11-13-story-0830-v2",
@@ -809,7 +809,7 @@
     "comments": 0,
     "total_interactions": 1
    },
-   "metricas_em": "2026-12-26T21:15:07.689+00:00"
+   "metricas_em": "2026-12-27T13:30:18.852+00:00"
   },
   {
    "id": "2026-11-14-reels-crepioca",
@@ -829,7 +829,7 @@
     "total_interactions": 6,
     "ig_reels_avg_watch_time": 4535
    },
-   "metricas_em": "2026-12-27T03:45:07.376+00:00"
+   "metricas_em": "2026-12-27T13:30:12.006+00:00"
   },
   {
    "id": "2026-11-14-story-0830-v2",
@@ -865,7 +865,7 @@
     "comments": 0,
     "total_interactions": 1
    },
-   "metricas_em": "2026-12-27T03:45:07.766+00:00"
+   "metricas_em": "2026-12-27T13:30:12.524+00:00"
   },
   {
    "id": "2026-11-15-reels-pressao-x-comum",
@@ -885,7 +885,7 @@
     "total_interactions": 4,
     "ig_reels_avg_watch_time": 5140
    },
-   "metricas_em": "2026-12-27T03:45:11.42+00:00"
+   "metricas_em": "2026-12-27T13:30:16.902+00:00"
   },
   {
    "id": "2026-11-15-story-0830-v2",
@@ -921,7 +921,7 @@
     "comments": 0,
     "total_interactions": 1
    },
-   "metricas_em": "2026-12-27T00:30:08.343+00:00"
+   "metricas_em": "2026-12-27T10:15:08.443+00:00"
   },
   {
    "id": "2026-11-16-reels-arroz-sobras",
@@ -941,7 +941,7 @@
     "total_interactions": 3,
     "ig_reels_avg_watch_time": 5249
    },
-   "metricas_em": "2026-12-27T03:45:10.138+00:00"
+   "metricas_em": "2026-12-27T13:30:15.66+00:00"
   },
   {
    "id": "2026-11-16-story-0830-v2",
@@ -977,7 +977,7 @@
     "comments": 2,
     "total_interactions": 5
    },
-   "metricas_em": "2026-12-27T00:30:11.26+00:00"
+   "metricas_em": "2026-12-27T10:15:13.723+00:00"
   },
   {
    "id": "2026-11-17-reels-so-quem-ficou-sem-gas",
@@ -997,7 +997,7 @@
     "total_interactions": 3,
     "ig_reels_avg_watch_time": 2448
    },
-   "metricas_em": "2026-12-27T03:45:06.773+00:00"
+   "metricas_em": "2026-12-27T10:15:17.135+00:00"
   },
   {
    "id": "2026-11-17-story-0830-v2",
@@ -1033,7 +1033,7 @@
     "comments": 0,
     "total_interactions": 1
    },
-   "metricas_em": "2026-12-27T00:30:06.978+00:00"
+   "metricas_em": "2026-12-27T07:00:18.43+00:00"
   },
   {
    "id": "2026-11-18-reels-casa-da-mae",
@@ -1053,7 +1053,7 @@
     "total_interactions": 2,
     "ig_reels_avg_watch_time": 34840
    },
-   "metricas_em": "2026-12-27T03:45:10.721+00:00"
+   "metricas_em": "2026-12-27T13:30:16.386+00:00"
   },
   {
    "id": "2026-11-18-story-0830-v2",
@@ -1089,7 +1089,7 @@
     "comments": 0,
     "total_interactions": 2
    },
-   "metricas_em": "2026-12-26T21:15:10.153+00:00"
+   "metricas_em": "2026-12-27T07:00:13.72+00:00"
   },
   {
    "id": "2026-11-19-reels-3-jantas",
@@ -1109,7 +1109,7 @@
     "total_interactions": 6,
     "ig_reels_avg_watch_time": 5540
    },
-   "metricas_em": "2026-12-27T00:30:12.522+00:00"
+   "metricas_em": "2026-12-27T10:15:15.24+00:00"
   },
   {
    "id": "2026-11-19-story-0830-v2",
@@ -1145,7 +1145,7 @@
     "comments": 0,
     "total_interactions": 0
    },
-   "metricas_em": "2026-12-27T03:45:06.273+00:00"
+   "metricas_em": "2026-12-27T10:15:16.725+00:00"
   },
   {
    "id": "2026-11-19-reels-pipoca",
@@ -1165,7 +1165,7 @@
     "total_interactions": 3,
     "ig_reels_avg_watch_time": 2885
    },
-   "metricas_em": "2026-12-27T00:30:07.812+00:00"
+   "metricas_em": "2026-12-27T07:00:19.803+00:00"
   },
   {
    "id": "2026-11-23-story-0830-v2",
@@ -1202,7 +1202,7 @@
     "total_interactions": 3,
     "ig_reels_avg_watch_time": 15648
    },
-   "metricas_em": "2026-12-27T03:45:09.757+00:00"
+   "metricas_em": "2026-12-27T13:30:15.208+00:00"
   },
   {
    "id": "2026-11-20-story-0830-v2",
@@ -1238,7 +1238,7 @@
     "comments": 0,
     "total_interactions": 1
    },
-   "metricas_em": "2026-12-27T03:45:08.295+00:00"
+   "metricas_em": "2026-12-27T13:30:12.92+00:00"
   },
   {
    "id": "2026-11-20-feed-5-marmitas-1-domingo",
@@ -1257,7 +1257,7 @@
     "comments": 0,
     "total_interactions": 0
    },
-   "metricas_em": "2026-12-27T03:45:09.212+00:00"
+   "metricas_em": "2026-12-27T13:30:14.68+00:00"
   },
   {
    "id": "2026-11-21-story-0830-v2",
@@ -1294,7 +1294,7 @@
     "total_interactions": 1,
     "ig_reels_avg_watch_time": 4943
    },
-   "metricas_em": "2026-12-26T21:15:08.265+00:00"
+   "metricas_em": "2026-12-27T13:30:19.455+00:00"
   },
   {
    "id": "2026-11-22-story-0830-v2",
@@ -1330,7 +1330,7 @@
     "comments": 0,
     "total_interactions": 1
    },
-   "metricas_em": "2026-12-26T21:15:13.405+00:00"
+   "metricas_em": "2026-12-27T07:00:17.743+00:00"
   },
   {
    "id": "2026-11-22-reels-gas-sem-balancar",
@@ -1350,7 +1350,7 @@
     "total_interactions": 1,
     "ig_reels_avg_watch_time": 5553
    },
-   "metricas_em": "2026-12-26T21:15:12.896+00:00"
+   "metricas_em": "2026-12-27T07:00:17.119+00:00"
   },
   {
    "id": "2026-11-23-reels-mae-no-domingo",
@@ -1370,7 +1370,7 @@
     "total_interactions": 1,
     "ig_reels_avg_watch_time": 2031
    },
-   "metricas_em": "2026-12-27T00:30:08.848+00:00"
+   "metricas_em": "2026-12-27T10:15:09.55+00:00"
   },
   {
    "id": "2026-11-22-feed-frases-de-mae-na-cozinha",
@@ -1389,7 +1389,7 @@
     "comments": 0,
     "total_interactions": 1
    },
-   "metricas_em": "2026-12-27T00:30:09.249+00:00"
+   "metricas_em": "2026-12-27T10:15:10.032+00:00"
   },
   {
    "id": "2026-11-24-story-0830-v2",
@@ -1425,7 +1425,7 @@
     "comments": 0,
     "total_interactions": 1
    },
-   "metricas_em": "2026-12-27T00:30:12.115+00:00"
+   "metricas_em": "2026-12-27T10:15:14.68+00:00"
   },
   {
    "id": "2026-11-24-reels-anote-a-data",
@@ -1445,7 +1445,7 @@
     "total_interactions": 2,
     "ig_reels_avg_watch_time": 3743
    },
-   "metricas_em": "2026-12-26T21:15:09.739+00:00"
+   "metricas_em": "2026-12-27T13:30:20.606+00:00"
   },
   {
    "id": "2026-11-25-story-0830-v2",
@@ -1481,7 +1481,7 @@
     "comments": 0,
     "total_interactions": 2
    },
-   "metricas_em": "2026-12-27T03:45:12.407+00:00"
+   "metricas_em": "2026-12-27T13:30:18.235+00:00"
   },
   {
    "id": "2026-11-25-reels-cuscuz-na-cuscuzeira",
@@ -1501,7 +1501,7 @@
     "total_interactions": 2,
     "ig_reels_avg_watch_time": 5474
    },
-   "metricas_em": "2026-12-27T00:30:09.675+00:00"
+   "metricas_em": "2026-12-27T10:15:10.842+00:00"
   },
   {
    "id": "2026-11-26-story-0830-v2",
@@ -1537,7 +1537,7 @@
     "comments": 0,
     "total_interactions": 0
    },
-   "metricas_em": "2026-12-26T21:15:11.342+00:00"
+   "metricas_em": "2026-12-27T07:00:15.037+00:00"
   },
   {
    "id": "2026-11-26-reels-botijao-na-lista-da-ceia",
@@ -1557,7 +1557,7 @@
     "total_interactions": 1,
     "ig_reels_avg_watch_time": 3615
    },
-   "metricas_em": "2026-12-27T00:30:10.873+00:00"
+   "metricas_em": "2026-12-27T10:15:12.419+00:00"
   },
   {
    "id": "2026-11-27-story-0830-v2",
@@ -1594,7 +1594,7 @@
     "total_interactions": 26,
     "ig_reels_avg_watch_time": 10072
    },
-   "metricas_em": "2026-12-27T00:30:11.69+00:00"
+   "metricas_em": "2026-12-27T10:15:14.129+00:00"
   },
   {
    "id": "2026-11-28-reels-pink-friday-air-fryer",
@@ -1614,7 +1614,7 @@
     "total_interactions": 22,
     "ig_reels_avg_watch_time": 8506
    },
-   "metricas_em": "2026-12-27T00:30:10.34+00:00"
+   "metricas_em": "2026-12-27T10:15:11.31+00:00"
   },
   {
    "id": "2026-11-29-reels-pink-friday-quinze-reais-seus",
@@ -1634,7 +1634,7 @@
     "total_interactions": 7,
     "ig_reels_avg_watch_time": 7459
    },
-   "metricas_em": "2026-12-26T21:15:11.895+00:00"
+   "metricas_em": "2026-12-27T07:00:15.639+00:00"
   },
   {
    "id": "2026-11-30-reels-pink-friday-nao-compre-gas-hoje",
@@ -1654,7 +1654,7 @@
     "total_interactions": 6,
     "ig_reels_avg_watch_time": 7865
    },
-   "metricas_em": "2026-12-27T03:45:08.721+00:00"
+   "metricas_em": "2026-12-27T13:30:13.43+00:00"
   },
   {
    "id": "2026-11-30-reels-pink-friday-ninguem-lembrou",
@@ -1674,7 +1674,7 @@
     "total_interactions": 6,
     "ig_reels_avg_watch_time": 36354
    },
-   "metricas_em": "2026-12-27T03:45:11.85+00:00"
+   "metricas_em": "2026-12-27T13:30:17.756+00:00"
   },
   {
    "id": "2026-12-01-reels-real-tres-tipos-de-pessoa",
@@ -1694,7 +1694,7 @@
     "total_interactions": 8,
     "ig_reels_avg_watch_time": 7376
    },
-   "metricas_em": "2026-12-27T00:30:12.954+00:00"
+   "metricas_em": "2026-12-27T10:15:15.911+00:00"
   },
   {
    "id": "2026-12-02-reels-real-roleta-quanto-ela-da",
@@ -1714,7 +1714,7 @@
     "total_interactions": 3,
     "ig_reels_avg_watch_time": 5071
    },
-   "metricas_em": "2026-12-27T00:30:07.37+00:00"
+   "metricas_em": "2026-12-27T07:00:18.986+00:00"
   },
   {
    "id": "2026-12-03-reels-real-comenta-roleta",
@@ -1734,7 +1734,7 @@
     "total_interactions": 5,
     "ig_reels_avg_watch_time": 4269
    },
-   "metricas_em": "2026-12-26T21:15:08.774+00:00"
+   "metricas_em": "2026-12-27T13:30:19.912+00:00"
   },
   {
    "id": "2026-12-04-reels-real-roleta-quanto-voce-ganharia",
@@ -1754,7 +1754,7 @@
     "total_interactions": 2,
     "ig_reels_avg_watch_time": 11149
    },
-   "metricas_em": "2026-12-27T03:45:05.645+00:00"
+   "metricas_em": "2026-12-27T10:15:16.345+00:00"
   }
  ]
 }
